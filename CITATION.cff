@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "TAKE.HK AI Film Festivals, Contests & Open Calls Index"
+message: "If you cite this festival directory or deadline dataset, please cite TAKE.HK as below."
+type: dataset
+authors:
+  - name: "TAKE.HK"
+    website: "https://take.hk/en/"
+url: "https://take.hk/en/opportunities/"
+repository-code: "https://github.com/take-hk/ai-film-festivals"
+license: MIT
+abstract: >
+  Daily-synced open dataset of AI film festivals, platform contests, open calls,
+  recurring festival submission guides, and subscribable iCalendar (.ics) deadlines
+  mirrored from https://take.hk/en/opportunities/.
+keywords:
+  - ai-film-festivals
+  - ai-filmmaking
+  - open-calls
+  - film-contests
+  - generative-video
+  - icalendar
+  - take-hk

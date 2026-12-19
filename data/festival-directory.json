@@ -1,0 +1,253 @@
+{
+  "schema": "take-ai-film-festivals-directory/v1",
+  "source": "https://take.hk/en/opportunities/library/",
+  "updated": "2026-12-19",
+  "count": 35,
+  "festivals": [
+    {
+      "position": 1,
+      "slug": "aima",
+      "name": "AI Movie Awards (AIMA)",
+      "url_en": "https://take.hk/en/opportunities/library/aima/",
+      "url_zh": "https://take.hk/opportunities/library/aima/"
+    },
+    {
+      "position": 2,
+      "slug": "aip",
+      "name": "All Is Prompt",
+      "url_en": "https://take.hk/en/opportunities/library/aip/",
+      "url_zh": "https://take.hk/opportunities/library/aip/"
+    },
+    {
+      "position": 3,
+      "slug": "bali",
+      "name": "AI FILM AWARDS BALI",
+      "url_en": "https://take.hk/en/opportunities/library/bali/",
+      "url_zh": "https://take.hk/opportunities/library/bali/"
+    },
+    {
+      "position": 4,
+      "slug": "berlin",
+      "name": "Berlin AI Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/berlin/",
+      "url_zh": "https://take.hk/opportunities/library/berlin/"
+    },
+    {
+      "position": 5,
+      "slug": "chicago",
+      "name": "Chicago AI Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/chicago/",
+      "url_zh": "https://take.hk/opportunities/library/chicago/"
+    },
+    {
+      "position": 6,
+      "slug": "csfcca",
+      "name": "CSFCCA International AI Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/csfcca/",
+      "url_zh": "https://take.hk/opportunities/library/csfcca/"
+    },
+    {
+      "position": 7,
+      "slug": "euchina",
+      "name": "EU–China Film Festival · AI Cinema & Future Storytelling Section",
+      "url_en": "https://take.hk/en/opportunities/library/euchina/",
+      "url_zh": "https://take.hk/opportunities/library/euchina/"
+    },
+    {
+      "position": 8,
+      "slug": "flick",
+      "name": "Flick AI Film Festival 2027",
+      "url_en": "https://take.hk/en/opportunities/library/flick/",
+      "url_zh": "https://take.hk/opportunities/library/flick/"
+    },
+    {
+      "position": 9,
+      "slug": "gento",
+      "name": "GenTO: Toronto AI Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/gento/",
+      "url_zh": "https://take.hk/opportunities/library/gento/"
+    },
+    {
+      "position": 10,
+      "slug": "hollywood",
+      "name": "AI International Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/hollywood/",
+      "url_zh": "https://take.hk/opportunities/library/hollywood/"
+    },
+    {
+      "position": 11,
+      "slug": "iaplay",
+      "name": "IA Play International Film Festival (Madrid)",
+      "url_en": "https://take.hk/en/opportunities/library/iaplay/",
+      "url_zh": "https://take.hk/opportunities/library/iaplay/"
+    },
+    {
+      "position": 12,
+      "slug": "india",
+      "name": "AI Film & Ads Awards India",
+      "url_en": "https://take.hk/en/opportunities/library/india/",
+      "url_zh": "https://take.hk/opportunities/library/india/"
+    },
+    {
+      "position": 13,
+      "slug": "jiff",
+      "name": "Jaipur International Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/jiff/",
+      "url_zh": "https://take.hk/opportunities/library/jiff/"
+    },
+    {
+      "position": 14,
+      "slug": "korea",
+      "name": "Korea AI Cinema Festival",
+      "url_en": "https://take.hk/en/opportunities/library/korea/",
+      "url_zh": "https://take.hk/opportunities/library/korea/"
+    },
+    {
+      "position": 15,
+      "slug": "kyoto",
+      "name": "Kyoto Cinematica",
+      "url_en": "https://take.hk/en/opportunities/library/kyoto/",
+      "url_zh": "https://take.hk/opportunities/library/kyoto/"
+    },
+    {
+      "position": 16,
+      "slug": "laaimpa",
+      "name": "Los Angeles AI Motion Pictures Awards (LAAIMPA)",
+      "url_en": "https://take.hk/en/opportunities/library/laaimpa/",
+      "url_zh": "https://take.hk/opportunities/library/laaimpa/"
+    },
+    {
+      "position": 17,
+      "slug": "lasvegas",
+      "name": "AI Film Awards Las Vegas",
+      "url_en": "https://take.hk/en/opportunities/library/lasvegas/",
+      "url_zh": "https://take.hk/opportunities/library/lasvegas/"
+    },
+    {
+      "position": 18,
+      "slug": "lifeart",
+      "name": "AI Global Film Festival | LifeArt",
+      "url_en": "https://take.hk/en/opportunities/library/lifeart/",
+      "url_zh": "https://take.hk/opportunities/library/lifeart/"
+    },
+    {
+      "position": 19,
+      "slug": "malaga",
+      "name": "AI FilmFest Málaga",
+      "url_en": "https://take.hk/en/opportunities/library/malaga/",
+      "url_zh": "https://take.hk/opportunities/library/malaga/"
+    },
+    {
+      "position": 20,
+      "slug": "metamorph",
+      "name": "Meta Morph AI Film Award",
+      "url_en": "https://take.hk/en/opportunities/library/metamorph/",
+      "url_zh": "https://take.hk/opportunities/library/metamorph/"
+    },
+    {
+      "position": 21,
+      "slug": "montreal",
+      "name": "AI CINEMA",
+      "url_en": "https://take.hk/en/opportunities/library/montreal/",
+      "url_zh": "https://take.hk/opportunities/library/montreal/"
+    },
+    {
+      "position": 22,
+      "slug": "napoli",
+      "name": "Napoli AI Film Festival (Naples)",
+      "url_en": "https://take.hk/en/opportunities/library/napoli/",
+      "url_zh": "https://take.hk/opportunities/library/napoli/"
+    },
+    {
+      "position": 23,
+      "slug": "omni-tokyo",
+      "name": "OMNI TOKYO 2027 (OMNI International AI Film Festival, Tokyo edition)",
+      "url_en": "https://take.hk/en/opportunities/library/omni-tokyo/",
+      "url_zh": "https://take.hk/opportunities/library/omni-tokyo/"
+    },
+    {
+      "position": 24,
+      "slug": "onart",
+      "name": "On Art AI",
+      "url_en": "https://take.hk/en/opportunities/library/onart/",
+      "url_zh": "https://take.hk/opportunities/library/onart/"
+    },
+    {
+      "position": 25,
+      "slug": "sapporo",
+      "name": "Sapporo International AI Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/sapporo/",
+      "url_zh": "https://take.hk/opportunities/library/sapporo/"
+    },
+    {
+      "position": 26,
+      "slug": "siliconvalley",
+      "name": "Silicon Valley AI Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/siliconvalley/",
+      "url_zh": "https://take.hk/opportunities/library/siliconvalley/"
+    },
+    {
+      "position": 27,
+      "slug": "singapore",
+      "name": "Singapore Film and Script Festival",
+      "url_en": "https://take.hk/en/opportunities/library/singapore/",
+      "url_zh": "https://take.hk/opportunities/library/singapore/"
+    },
+    {
+      "position": 28,
+      "slug": "slamdance",
+      "name": "Slamdance Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/slamdance/",
+      "url_zh": "https://take.hk/opportunities/library/slamdance/"
+    },
+    {
+      "position": 29,
+      "slug": "slop",
+      "name": "AI SLOP",
+      "url_en": "https://take.hk/en/opportunities/library/slop/",
+      "url_zh": "https://take.hk/opportunities/library/slop/"
+    },
+    {
+      "position": 30,
+      "slug": "taiff",
+      "name": "Türkiye International AI Film Festival",
+      "url_en": "https://take.hk/en/opportunities/library/taiff/",
+      "url_zh": "https://take.hk/opportunities/library/taiff/"
+    },
+    {
+      "position": 31,
+      "slug": "tokyo",
+      "name": "Tokyo Film & Screenplay Awards",
+      "url_en": "https://take.hk/en/opportunities/library/tokyo/",
+      "url_zh": "https://take.hk/opportunities/library/tokyo/"
+    },
+    {
+      "position": 32,
+      "slug": "waiff",
+      "name": "World AI Cinema Festival – Remember the Future",
+      "url_en": "https://take.hk/en/opportunities/library/waiff/",
+      "url_zh": "https://take.hk/opportunities/library/waiff/"
+    },
+    {
+      "position": 33,
+      "slug": "waiff-cannes",
+      "name": "World AI Film Festival (WAIFF) Cannes 2027",
+      "url_en": "https://take.hk/en/opportunities/library/waiff-cannes/",
+      "url_zh": "https://take.hk/opportunities/library/waiff-cannes/"
+    },
+    {
+      "position": 34,
+      "slug": "waiff-jaipur",
+      "name": "World AI Cinema Competition (Jaipur · via the JIFF page)",
+      "url_en": "https://take.hk/en/opportunities/library/waiff-jaipur/",
+      "url_zh": "https://take.hk/opportunities/library/waiff-jaipur/"
+    },
+    {
+      "position": 35,
+      "slug": "waimf",
+      "name": "WAIMF (World AI Movie Festival)",
+      "url_en": "https://take.hk/en/opportunities/library/waimf/",
+      "url_zh": "https://take.hk/opportunities/library/waimf/"
+    }
+  ]
+}

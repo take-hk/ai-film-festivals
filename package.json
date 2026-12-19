@@ -1,0 +1,32 @@
+{
+  "name": "@take-hk/ai-film-festivals",
+  "version": "1.0.0",
+  "description": "Daily-synced directory of AI film festivals, contests, open calls, and .ics deadlines — mirrored from TAKE.HK.",
+  "homepage": "https://take.hk/en/opportunities/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/take-hk/ai-film-festivals.git"
+  },
+  "bugs": {
+    "url": "https://github.com/take-hk/ai-film-festivals/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "check": "node scripts/sync.mjs --check",
+    "check-links": "node scripts/check_links.mjs",
+    "test": "node --test tests/*.test.js",
+    "verify": "npm test && npm run check"
+  },
+  "keywords": [
+    "ai-film-festivals",
+    "open-calls",
+    "film-contests",
+    "ai-filmmaking",
+    "icalendar",
+    "take-hk"
+  ]
+}
