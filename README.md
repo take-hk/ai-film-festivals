@@ -6,7 +6,7 @@
 > - **Recurring Festival Submission Library (35 festivals)**: [take.hk/en/opportunities/library/](https://take.hk/en/opportunities/library/)
 > - **Live Subscribable Calendar (.ics)**: [`https://take.hk/en/opportunities.ics`](https://take.hk/en/opportunities.ics) (or mirror [`calendar/ai-film-festivals.ics`](./calendar/ai-film-festivals.ics))
 > - **Public JSON API**: [`https://take.hk/api/opportunities.json`](https://take.hk/api/opportunities.json)
-> - **Data snapshot**: `2026-12-19` · **Active open calls**: `41` (`6` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `33`
+> - **Data snapshot**: `2026-12-20` · **Active open calls**: `43` (`7` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `35`
 
 ---
 
@@ -24,16 +24,16 @@ https://take.hk/en/opportunities.ics
 
 | Event / Contest | Prize Pool | Entry Fee | Deadline | Location | Verified | Official |
 |---|---|---|---|---|---|---|
-| **AKOOL AI Film Challenge** | $115,000 visible cash (promoted up to $500k) | To verify — see official page | 12/20 (timezone TBC) | online | 2026-12-15 | [Apply →](https://akool.com/aifilmchallenge) |
 | **Magnific Santa Auditions (Magnific × Kling)** | US$50,000 cash | Free | 12/25 per Magnific submission time (official site) | online | 2026-12-15 | [Apply →](https://www.magnific.com/santa-auditions) |
 | **ReelFlix AI Microdrama / AI Series Competition** | $100,000 + 5×$1,000 | Free | 12/31 (timezone TBC) | online | 2026-12-15 | [Apply →](https://reelflix.app/competition) |
 | **Chroma Awards Season 2** | $450,000+ combined total | Free | 2027-01-07 23:45 PT | online (submit.chromaawards.com) | 2026-12-15 | [Apply →](https://submit.chromaawards.com/) |
 | **Napoli AI Film Festival 2027** | to verify | to verify (FilmFreeway) | 2027-01-10 (timezone TBC) | Naples, Italy | 2026-12-15 | [Apply →](https://www.napoliaifilmfestival.com/competition/) |
 | **Flick AI Film Festival** | Best Film $10,000 + category prizes | Free | 2027-01-15 23:59 PT | online | 2026-12-15 | [Apply →](https://flick.art/festival) |
+| **Cascade Greenlight** | $100,000 official prize pool | Free | 2027-01-19 23:59 GST | online | 2026-12-15 | [Apply →](https://cascadestudio.ai/competition) |
 
 ---
 
-## 2. All Active Open Calls & Contests (41)
+## 2. All Active Open Calls & Contests (43)
 
 Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-open.csv) · [`data/opportunities.json`](./data/opportunities.json) · [Live Board](https://take.hk/en/opportunities/)
 
@@ -43,12 +43,14 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 |---|---|---|---|---|---|
 | AKOOL AI 电影挑战赛：不存在电影的预告片，免费投稿至 12 月 20 日，大奖 $50,000 _(orig.)_ | Contests & Open Calls | 2026-12-20 (tz TBC) | TBC (unverified) | [Official](https://info.akool.com/film-challenge-rules-regulations) | [Details →](https://take.hk/en/opportunities/akool-ai-0d5f5f/) |
 | AKOOL AI Film Challenge: $115,000 in named prizes, closes Dec 20 | Platform Contests | 2026-12-20 (tz TBC) | TBC (unverified) | [Official](https://www.akool.com/aifilmchallenge) | [Details →](https://take.hk/en/opportunities/akool-ai-film-challenge-in-named-prizes-ef364f/) |
-| Higgsfield RUN:TIME Sakuga: $200,000 animation hackathon, closes Dec 20, 07:00 Beijing | Platform Contests | 2026-12-20 | TBC (unverified) | [Official](https://higgsfield.ai/contests/runtime-sakuga?tab=rules) | [Details →](https://take.hk/en/opportunities/higgsfield-runtime-sakuga-ac373b/) |
+| AI 短片奖征集：最佳 AI 短片 1000 美元奖金，12 月 21 日截止提交 _(orig.)_ | Contests & Open Calls | 2026-12-21 (tz TBC) | TBC (unverified) | [Official](https://x.com/aifilmfestorg/status/2134143062532395160) | [Details →](https://take.hk/en/opportunities/contest-ai-b4a75c/) |
 | Magnific Santa Auditions: $50,000 prize pool, closes Dec 25 | Platform Contests | 2026-12-25 (tz TBC) | TBC (unverified) | [Official](https://www.magnific.com/santa-auditions) | [Details →](https://take.hk/en/opportunities/magnific-santa-auditions-545837/) |
+| Kling 4.5 Preview 动作片挑战开启：投稿期至 12 月 28 日 _(orig.)_ | Contests & Open Calls | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://x.com/Kling_ai/status/2134119322087825701) | [Details →](https://take.hk/en/opportunities/kling-preview-e6ecc2/) |
 | Kyoto Cinematica 征集：Extended 截止 12 月 28 日（含 AI Film 类别） _(orig.)_ | Film Festivals | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://kyotocinematica.com/) | [Details →](https://take.hk/en/opportunities/kyoto-cinematica-fc2f56/) |
 | Silicon Valley AI Film Festival：观众选择奖免费征集至 12 月 28 日 _(orig.)_ | Film Festivals | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://www.svaiff.com/news) | [Details →](https://take.hk/en/opportunities/silicon-valley-ai-film-festival-285c52/) |
 | TapNow AI sports animation contest: 30-second to 3-minute originals, closes Dec 28 | Platform Contests | 2026-12-28 | TBC (unverified) | [Official](https://x.com/TapNow_JP/status/2132437466280010212) | [Details →](https://take.hk/en/opportunities/tapnow-5d5be0/) |
 | Dobogó 3 万美元征集 AI 剧试播集，12 月 30 日截止：进 30 强独家与否自选 _(orig.)_ | Contests & Open Calls | 2026-12-30 (tz TBC) | TBC (unverified) | [Official](https://studio.dobogo.app/awards) | [Details →](https://take.hk/en/opportunities/dobogo-ai-2c7efa/) |
+| Kling 4.5 Preview 动画挑战赛：奖池 4.7 万美元现金加 110 万积分，12 月 30 日截止 _(orig.)_ | Contests & Open Calls | 2026-12-30 (tz TBC) | TBC (unverified) | [Official](https://x.com/Kling_ai/status/2134212150147023008) | [Details →](https://take.hk/en/opportunities/kling-preview-092c42/) |
 | MetaMorph × TapNow 冬季赛12月30日截止：免费投稿，冠军500英镑 _(orig.)_ | Other Opportunities | 2026-12-30 (tz TBC) | TBC (unverified) | [Official](https://filmfreeway.com/MetaMorphxTapNow) | [Details →](https://take.hk/en/opportunities/metamorph-tapnow-c68889/) |
 | Berlin AI Film Festival 第 2 届征集：Extended 截止 12 月 31 日 _(orig.)_ | Film Festivals | 2026-12-31 (tz TBC) | TBC (unverified) | [Official](https://filmfreeway.com/AIBerlin) | [Details →](https://take.hk/en/opportunities/berlin-ai-film-festival-c3eebe/) |
 | ReelFlix AI Series Competition: $105,000, closes Dec 31 | Platform Contests | 2026-12-31 (tz TBC) | TBC (unverified) | [Official](https://reelflix.app/competition) | [Details →](https://take.hk/en/opportunities/reelflix-ai-series-competition-closes-dec-f85079/) |

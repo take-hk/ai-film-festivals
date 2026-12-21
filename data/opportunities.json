@@ -1,9 +1,9 @@
 {
   "schema": "take-ai-film-festivals-opportunities/v1",
   "source": "https://take.hk/api/opportunities.json",
-  "updated": "2026-12-19",
-  "count": 47,
-  "open_count": 41,
+  "updated": "2026-12-20",
+  "count": 50,
+  "open_count": 43,
   "items": [
     {
       "slug": "akool-ai-0d5f5f",
@@ -44,23 +44,23 @@
       "take_url_zh": "https://take.hk/opportunities/akool-ai-film-challenge-in-named-prizes-ef364f/"
     },
     {
-      "slug": "higgsfield-runtime-sakuga-ac373b",
-      "title": "Higgsfield RUN:TIME Sakuga: $200,000 animation hackathon, closes Dec 20, 07:00 Beijing",
-      "title_en": "Higgsfield RUN:TIME Sakuga: $200,000 animation hackathon, closes Dec 20, 07:00 Beijing",
-      "title_original": "Higgsfield Runtime Sakuga 动画黑客松开放投稿：20万美元奖池，12月20日07:00截止",
-      "is_english_translated": true,
-      "category": "Platform Contests",
+      "slug": "contest-ai-b4a75c",
+      "title": "AI 短片奖征集：最佳 AI 短片 1000 美元奖金，12 月 21 日截止提交",
+      "title_en": null,
+      "title_original": "AI 短片奖征集：最佳 AI 短片 1000 美元奖金，12 月 21 日截止提交",
+      "is_english_translated": false,
+      "category": "Contests & Open Calls",
       "status": "open",
-      "deadline": "2026-12-20",
-      "deadline_at": "2026-12-20T07:00:00+08:00",
-      "deadline_tz_status": "stated_beijing",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21",
+      "deadline_tz_status": "timezone_unknown",
       "fee_status": "not_verified",
       "fee_display": "TBC (unverified)",
       "verified_at": null,
-      "listed_date": "2026-12-16",
-      "official_url": "https://higgsfield.ai/contests/runtime-sakuga?tab=rules",
-      "take_url_en": "https://take.hk/en/opportunities/higgsfield-runtime-sakuga-ac373b/",
-      "take_url_zh": "https://take.hk/opportunities/higgsfield-runtime-sakuga-ac373b/"
+      "listed_date": "2026-12-19",
+      "official_url": "https://x.com/aifilmfestorg/status/2134143062532395160",
+      "take_url_en": "https://take.hk/en/opportunities/contest-ai-b4a75c/",
+      "take_url_zh": "https://take.hk/opportunities/contest-ai-b4a75c/"
     },
     {
       "slug": "magnific-santa-auditions-545837",
@@ -80,6 +80,25 @@
       "official_url": "https://www.magnific.com/santa-auditions",
       "take_url_en": "https://take.hk/en/opportunities/magnific-santa-auditions-545837/",
       "take_url_zh": "https://take.hk/opportunities/magnific-santa-auditions-545837/"
+    },
+    {
+      "slug": "kling-preview-e6ecc2",
+      "title": "Kling 4.5 Preview 动作片挑战开启：投稿期至 12 月 28 日",
+      "title_en": null,
+      "title_original": "Kling 4.5 Preview 动作片挑战开启：投稿期至 12 月 28 日",
+      "is_english_translated": false,
+      "category": "Contests & Open Calls",
+      "status": "open",
+      "deadline": "2026-12-28",
+      "deadline_at": "2026-12-28",
+      "deadline_tz_status": "timezone_unknown",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-19",
+      "official_url": "https://x.com/Kling_ai/status/2134119322087825701",
+      "take_url_en": "https://take.hk/en/opportunities/kling-preview-e6ecc2/",
+      "take_url_zh": "https://take.hk/opportunities/kling-preview-e6ecc2/"
     },
     {
       "slug": "kyoto-cinematica-fc2f56",
@@ -156,6 +175,25 @@
       "official_url": "https://studio.dobogo.app/awards",
       "take_url_en": "https://take.hk/en/opportunities/dobogo-ai-2c7efa/",
       "take_url_zh": "https://take.hk/opportunities/dobogo-ai-2c7efa/"
+    },
+    {
+      "slug": "kling-preview-092c42",
+      "title": "Kling 4.5 Preview 动画挑战赛：奖池 4.7 万美元现金加 110 万积分，12 月 30 日截止",
+      "title_en": null,
+      "title_original": "Kling 4.5 Preview 动画挑战赛：奖池 4.7 万美元现金加 110 万积分，12 月 30 日截止",
+      "is_english_translated": false,
+      "category": "Contests & Open Calls",
+      "status": "open",
+      "deadline": "2026-12-30",
+      "deadline_at": "2026-12-30",
+      "deadline_tz_status": "timezone_unknown",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-19",
+      "official_url": "https://x.com/Kling_ai/status/2134212150147023008",
+      "take_url_en": "https://take.hk/en/opportunities/kling-preview-092c42/",
+      "take_url_zh": "https://take.hk/opportunities/kling-preview-092c42/"
     },
     {
       "slug": "metamorph-tapnow-c68889",
@@ -783,6 +821,25 @@
       "official_url": "https://x.com/runwayml/status/2123098732770263485",
       "take_url_en": "https://take.hk/en/opportunities/runway-ai-2027-81c48c/",
       "take_url_zh": "https://take.hk/opportunities/runway-ai-2027-81c48c/"
+    },
+    {
+      "slug": "higgsfield-runtime-sakuga-ac373b",
+      "title": "Higgsfield RUN:TIME Sakuga: $200,000 animation hackathon, closes Dec 20, 07:00 Beijing",
+      "title_en": "Higgsfield RUN:TIME Sakuga: $200,000 animation hackathon, closes Dec 20, 07:00 Beijing",
+      "title_original": "Higgsfield Runtime Sakuga 动画黑客松开放投稿：20万美元奖池，12月20日07:00截止",
+      "is_english_translated": true,
+      "category": "Platform Contests",
+      "status": "stale",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T07:00:00+08:00",
+      "deadline_tz_status": "stated_beijing",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-16",
+      "official_url": "https://higgsfield.ai/contests/runtime-sakuga?tab=rules",
+      "take_url_en": "https://take.hk/en/opportunities/higgsfield-runtime-sakuga-ac373b/",
+      "take_url_zh": "https://take.hk/opportunities/higgsfield-runtime-sakuga-ac373b/"
     },
     {
       "slug": "chroma-awards-6e2fbd",

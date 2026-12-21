@@ -1,24 +1,9 @@
 {
   "schema": "take-ai-film-festivals-featured/v1",
   "source": "https://take.hk/api/home-bundle.json?lang=en",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "count": 6,
   "items": [
-    {
-      "id": "fest-006",
-      "name": "AKOOL AI Film Challenge",
-      "status": "open",
-      "verified": true,
-      "deadline_iso": "2026-12-20",
-      "deadline_display": "12/20 (timezone TBC)",
-      "entry_fee": "To verify — see official page",
-      "free": false,
-      "prize": "$115,000 visible cash (promoted up to $500k)",
-      "prize_usd": 115000,
-      "location": "online",
-      "official_url": "https://akool.com/aifilmchallenge",
-      "checked_at": "2026-12-15"
-    },
     {
       "id": "fest-007",
       "name": "Magnific Santa Auditions (Magnific × Kling)",
@@ -92,6 +77,21 @@
       "prize_usd": 10000,
       "location": "online",
       "official_url": "https://flick.art/festival",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "fest-015",
+      "name": "Cascade Greenlight",
+      "status": "open",
+      "verified": true,
+      "deadline_iso": "2027-01-19",
+      "deadline_display": "2027-01-19 23:59 GST",
+      "entry_fee": "Free",
+      "free": true,
+      "prize": "$100,000 official prize pool",
+      "prize_usd": 100000,
+      "location": "online",
+      "official_url": "https://cascadestudio.ai/competition",
       "checked_at": "2026-12-15"
     }
   ]
