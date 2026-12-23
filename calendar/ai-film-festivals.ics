@@ -9,84 +9,58 @@ X-WR-CALDESC:Submission deadlines from https://take.hk/en/opportunities/ (v
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:akool-ai-0d5f5f@take.hk
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: AKOOL AI 电影挑战赛：不存在电影的预告片，
- 免费投稿至 12 月 20 日，大奖 $50\,000
-DESCRIPTION:https://take.hk/en/opportunities/akool-ai-0d5f5f/\nOfficial: ht
- tps://info.akool.com/film-challenge-rules-regulations\nDeadline date as li
- sted on Take\; timezone status: timezone_unknown. Verify rules and deadlin
- e on the official page.
-URL:https://take.hk/en/opportunities/akool-ai-0d5f5f/
+UID:emergent-ai-video-fest-1220@take.hk
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deadline: Emergent AI Video Fest：现金奖合计 26\,400 美元
+ 、200 名获奖，12 月 23 日截止
+DESCRIPTION:https://take.hk/en/opportunities/emergent-ai-video-fest-1220/\n
+ Official: https://app.emergent.sh/landing/video-fest/rules/\nDeadline date
+  as listed on Take\; timezone status: timezone_unknown. Verify rules and d
+ eadline on the official page.
+URL:https://take.hk/en/opportunities/emergent-ai-video-fest-1220/
 BEGIN:VALARM
 TRIGGER:-P3D
 ACTION:DISPLAY
-DESCRIPTION:AKOOL AI 电影挑战赛：不存在电影的预告片，免费
- 投稿至 12 月 20 日，大奖 $50\,000
+DESCRIPTION:Emergent AI Video Fest：现金奖合计 26\,400 美元、200 
+ 名获奖，12 月 23 日截止
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:AKOOL AI 电影挑战赛：不存在电影的预告片，免费
- 投稿至 12 月 20 日，大奖 $50\,000
+DESCRIPTION:Emergent AI Video Fest：现金奖合计 26\,400 美元、200 
+ 名获奖，12 月 23 日截止
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:akool-ai-film-challenge-in-named-prizes-ef364f@take.hk
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: AKOOL AI Film Challenge：具名奖 $115\,000，12 月 20
-  日截止
-DESCRIPTION:https://take.hk/en/opportunities/akool-ai-film-challenge-in-nam
- ed-prizes-ef364f/\nOfficial: https://www.akool.com/aifilmchallenge\nDeadli
- ne date as listed on Take\; timezone status: timezone_unknown. Verify rule
- s and deadline on the official page.
-URL:https://take.hk/en/opportunities/akool-ai-film-challenge-in-named-prize
- s-ef364f/
+UID:ai-utc-5fa056@take.hk
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: 「创意无界」AI电影大赛临近截止：12月24日
+ 15:59 UTC关闭
+DESCRIPTION:https://take.hk/en/opportunities/ai-utc-5fa056/\nOfficial: http
+ s://x.com/buildsoon/status/2135378322897183221\nDeadline date as listed on
+  Take\; timezone status: stated_utc. Verify rules and deadline on the offi
+ cial page.
+URL:https://take.hk/en/opportunities/ai-utc-5fa056/
 BEGIN:VALARM
 TRIGGER:-P3D
 ACTION:DISPLAY
-DESCRIPTION:AKOOL AI Film Challenge：具名奖 $115\,000，12 月 20 日
- 截止
+DESCRIPTION:「创意无界」AI电影大赛临近截止：12月24日15:59 
+ UTC关闭
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:AKOOL AI Film Challenge：具名奖 $115\,000，12 月 20 日
- 截止
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:contest-ai-b4a75c@take.hk
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Deadline: AI 短片奖征集：最佳 AI 短片 1000 美元奖金
- ，12 月 21 日截止提交
-DESCRIPTION:https://take.hk/en/opportunities/contest-ai-b4a75c/\nOfficial: 
- https://x.com/aifilmfestorg/status/2134143062532395160\nDeadline date as l
- isted on Take\; timezone status: timezone_unknown. Verify rules and deadli
- ne on the official page.
-URL:https://take.hk/en/opportunities/contest-ai-b4a75c/
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:AI 短片奖征集：最佳 AI 短片 1000 美元奖金，12 
- 月 21 日截止提交
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:AI 短片奖征集：最佳 AI 短片 1000 美元奖金，12 
- 月 21 日截止提交
+DESCRIPTION:「创意无界」AI电影大赛临近截止：12月24日15:59 
+ UTC关闭
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:magnific-santa-auditions-545837@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Magnific Santa Auditions 征集奖池 5 万美元，12 
@@ -110,33 +84,33 @@ DESCRIPTION:Magnific Santa Auditions 征集奖池 5 万美元，12 月 25
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:kling-preview-e6ecc2@take.hk
-DTSTAMP:20261220T000000Z
+UID:kling45-action-1219@take.hk
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Deadline: Kling 4.5 Preview 动作片挑战开启：投稿期至 12
-  月 28 日
-DESCRIPTION:https://take.hk/en/opportunities/kling-preview-e6ecc2/\nOfficia
- l: https://x.com/Kling_ai/status/2134119322087825701\nDeadline date as lis
- ted on Take\; timezone status: timezone_unknown. Verify rules and deadline
-  on the official page.
-URL:https://take.hk/en/opportunities/kling-preview-e6ecc2/
+SUMMARY:Deadline: Kling 4.5 Preview 动作片挑战赛开启：奖池 25\,0
+ 00 美元加 70 万积分，12 月 28 日截止
+DESCRIPTION:https://take.hk/en/opportunities/kling45-action-1219/\nOfficial
+ : https://x.com/Kling_ai/status/2134119322087825701\nDeadline date as list
+ ed on Take\; timezone status: timezone_unknown. Verify rules and deadline 
+ on the official page.
+URL:https://take.hk/en/opportunities/kling45-action-1219/
 BEGIN:VALARM
 TRIGGER:-P3D
 ACTION:DISPLAY
-DESCRIPTION:Kling 4.5 Preview 动作片挑战开启：投稿期至 12 月 2
- 8 日
+DESCRIPTION:Kling 4.5 Preview 动作片挑战赛开启：奖池 25\,000 美
+ 元加 70 万积分，12 月 28 日截止
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Kling 4.5 Preview 动作片挑战开启：投稿期至 12 月 2
- 8 日
+DESCRIPTION:Kling 4.5 Preview 动作片挑战赛开启：奖池 25\,000 美
+ 元加 70 万积分，12 月 28 日截止
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kyoto-cinematica-fc2f56@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Kyoto Cinematica 征集：Extended 截止 12 月 28 日
@@ -161,7 +135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:silicon-valley-ai-film-festival-285c52@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Silicon Valley AI Film Festival：观众选择奖免费
@@ -187,7 +161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tapnow-5d5be0@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: TapNow 运动动画大赏开启：征集 30 秒至 3 分
@@ -212,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dobogo-ai-2c7efa@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Dobogó 3 万美元征集 AI 剧试播集，12 月 30 日
@@ -236,33 +210,33 @@ DESCRIPTION:Dobogó 3 万美元征集 AI 剧试播集，12 月 30 日截止
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:kling-preview-092c42@take.hk
-DTSTAMP:20261220T000000Z
+UID:kling45-animation-1219@take.hk
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:Deadline: Kling 4.5 Preview 动画挑战赛：奖池 4.7 万美元
- 现金加 110 万积分，12 月 30 日截止
-DESCRIPTION:https://take.hk/en/opportunities/kling-preview-092c42/\nOfficia
- l: https://x.com/Kling_ai/status/2134212150147023008\nDeadline date as lis
- ted on Take\; timezone status: timezone_unknown. Verify rules and deadline
+SUMMARY:Deadline: Kling 4.5 Preview 动画挑战赛开启：奖池 47\,000 
+ 美元加 110 万积分，12 月 30 日截止
+DESCRIPTION:https://take.hk/en/opportunities/kling45-animation-1219/\nOffic
+ ial: https://x.com/Kling_ai/status/2134212150147023008\nDeadline date as l
+ isted on Take\; timezone status: stated_beijing. Verify rules and deadline
   on the official page.
-URL:https://take.hk/en/opportunities/kling-preview-092c42/
+URL:https://take.hk/en/opportunities/kling45-animation-1219/
 BEGIN:VALARM
 TRIGGER:-P3D
 ACTION:DISPLAY
-DESCRIPTION:Kling 4.5 Preview 动画挑战赛：奖池 4.7 万美元现金
+DESCRIPTION:Kling 4.5 Preview 动画挑战赛开启：奖池 47\,000 美元
  加 110 万积分，12 月 30 日截止
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Kling 4.5 Preview 动画挑战赛：奖池 4.7 万美元现金
+DESCRIPTION:Kling 4.5 Preview 动画挑战赛开启：奖池 47\,000 美元
  加 110 万积分，12 月 30 日截止
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:metamorph-tapnow-c68889@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: MetaMorph × TapNow 冬季赛12月30日截止：免费投
@@ -287,7 +261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:berlin-ai-film-festival-c3eebe@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Berlin AI Film Festival 第 2 届征集：Extended 截止
@@ -312,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:reelflix-ai-series-competition-closes-dec-f85079@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: ReelFlix AI 剧集赛：奖金 $105\,000，12 月 31 日
@@ -336,7 +310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:omni-international-ai-film-festival-tokyo-3f8914@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: OMNI TOKYO 2027 征集：免费投稿，奖金总额 ¥50
@@ -362,7 +336,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pixverse-v7-5d6ca3@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: PixVerse V7 圣诞提示词征集：分享提示词入提
@@ -386,8 +360,33 @@ DESCRIPTION:PixVerse V7 圣诞提示词征集：分享提示词入提示词
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:aimmovie-ai-20c754@take.hk
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: 首届AIMMOVIE AI电影奖开放征集：5至30分钟AI
+ 影片，2027年1月10日截止
+DESCRIPTION:https://take.hk/en/opportunities/aimmovie-ai-20c754/\nOfficial:
+  https://studioaim.co.kr/en/media/6b29dc8606c99c0554c070b7\nDeadline date 
+ as listed on Take\; timezone status: timezone_unknown. Verify rules and de
+ adline on the official page.
+URL:https://take.hk/en/opportunities/aimmovie-ai-20c754/
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:首届AIMMOVIE AI电影奖开放征集：5至30分钟AI影片
+ ，2027年1月10日截止
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:首届AIMMOVIE AI电影奖开放征集：5至30分钟AI影片
+ ，2027年1月10日截止
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:napoli-ai-film-festival-81a77c@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Napoli AI Film Festival 征集：2027 年 1 月 10 日截
@@ -412,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cuddler-ai-d84da8@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Deadline: Cuddler AI 短片奖开放报名：头奖1500美元、题
@@ -436,12 +435,37 @@ DESCRIPTION:Cuddler AI 短片奖开放报名：头奖1500美元、题材不
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:migoo-happywan-same-prompt-contest-8be004@take.hk
-DTSTAMP:20261220T000000Z
+UID:ai-happywan-80ff44@take.hk
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Deadline: Migoo × HappyWan 同提示词对比赛：奖金 $5\,000
- ，2027 年 1 月 14 日（PT）截止
+SUMMARY:Deadline: 阿里云 AI 电影奖现金奖池 120 万元：HappyWan 
+ 作品 1 月 14 日截止
+DESCRIPTION:https://take.hk/en/opportunities/ai-happywan-80ff44/\nOfficial:
+  https://x.com/buildsoon/status/2134955789143937068\nDeadline date as list
+ ed on Take\; timezone status: timezone_unknown. Verify rules and deadline 
+ on the official page.
+URL:https://take.hk/en/opportunities/ai-happywan-80ff44/
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:阿里云 AI 电影奖现金奖池 120 万元：HappyWan 作品
+  1 月 14 日截止
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:阿里云 AI 电影奖现金奖池 120 万元：HappyWan 作品
+  1 月 14 日截止
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:migoo-happywan-same-prompt-contest-8be004@take.hk
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Deadline: Migoo × HappyWan 同提示词对比赛：奖金池 $5\,0
+ 00，2027 年 1 月 14 日（PT）截止
 DESCRIPTION:https://take.hk/en/opportunities/migoo-happywan-same-prompt-con
  test-8be004/\nOfficial: https://x.com/MigooAI/status/2133854883740827847\n
  Deadline date as listed on Take\; timezone status: timezone_unknown. Verif
@@ -451,19 +475,19 @@ URL:https://take.hk/en/opportunities/migoo-happywan-same-prompt-contest-8be
 BEGIN:VALARM
 TRIGGER:-P3D
 ACTION:DISPLAY
-DESCRIPTION:Migoo × HappyWan 同提示词对比赛：奖金 $5\,000，2027
-  年 1 月 14 日（PT）截止
+DESCRIPTION:Migoo × HappyWan 同提示词对比赛：奖金池 $5\,000，2
+ 027 年 1 月 14 日（PT）截止
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Migoo × HappyWan 同提示词对比赛：奖金 $5\,000，2027
-  年 1 月 14 日（PT）截止
+DESCRIPTION:Migoo × HappyWan 同提示词对比赛：奖金池 $5\,000，2
+ 027 年 1 月 14 日（PT）截止
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:flick-ai-film-festival-2027-4f7a69@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Flick AI Film Festival 2027 征集：免费投稿，奖
@@ -488,7 +512,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cascade-greenlight-49e03f@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: Cascade Greenlight 竞赛截止口径更新：官方规
@@ -513,7 +537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cascade-greenlight-cash-closes-jan-2027-1f2986@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: Cascade Greenlight 竞赛：现金奖 $65\,000，2027 年
@@ -538,8 +562,56 @@ DESCRIPTION:Cascade Greenlight 竞赛：现金奖 $65\,000，2027 年 1 月
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:contest-ai-066544@take.hk
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline: 假期 AI 影视征集截稿清单：12 月 20 日至 1 
+ 月 21 日共 26 个截止日
+DESCRIPTION:https://take.hk/en/opportunities/contest-ai-066544/\nOfficial: 
+ https://aifilmcontests.com/topics/ai-film-contests-closing-over-the-holida
+ ys-2026\nDeadline date as listed on Take\; timezone status: timezone_unkno
+ wn. Verify rules and deadline on the official page.
+URL:https://take.hk/en/opportunities/contest-ai-066544/
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:假期 AI 影视征集截稿清单：12 月 20 日至 1 月 21 
+ 日共 26 个截止日
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:假期 AI 影视征集截稿清单：12 月 20 日至 1 月 21 
+ 日共 26 个截止日
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:louisa-ai-04a7f5@take.hk
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline: Louisa AI电影挑战开放征集：截稿2027年1月21
+ 日
+DESCRIPTION:https://take.hk/en/opportunities/louisa-ai-04a7f5/\nOfficial: h
+ ttps://x.com/kuo_chesterkuo/status/2135258737250046396\nDeadline date as l
+ isted on Take\; timezone status: timezone_unknown. Verify rules and deadli
+ ne on the official page.
+URL:https://take.hk/en/opportunities/louisa-ai-04a7f5/
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Louisa AI电影挑战开放征集：截稿2027年1月21日
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Louisa AI电影挑战开放征集：截稿2027年1月21日
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:chicago-ai-film-festival-231959@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Chicago AI Film Festival 2027 征集：12 月 31 日前
@@ -564,7 +636,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:curtas-vila-do-conde-7013e2@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Curtas Vila do Conde 是奥斯卡资格影展，25 欧元
@@ -589,7 +661,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nexmuse-ai-music-video-contest-pool-closes-e1687c@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: NEXMUSE AI 音乐视频赛：奖金池 ₩21\,000\,000，
@@ -615,7 +687,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:contest-2026-2027-f23042@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Deadline: 「映像作家100人2027」开始征集：2026 至 2027 
@@ -640,7 +712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-cinema-montreal-261e19@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Deadline: AI CINEMA Montréal 2027 征集：最终截止 2027 年 2
@@ -665,7 +737,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bloom-generative-ai-video-contest-prize-pool-4c5bce@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline: BLOOM 生成 AI 映像大赛：奖金总额 ¥1\,000\,000
@@ -691,7 +763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rain-2027-9a9fe7@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: ＋RAIN 电影节 2027 开启征集：2027 年 2 月 15 
@@ -716,7 +788,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:world-ai-film-festival-waiff-cannes-2027-381727@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: World AI Film Festival（WAIFF）Cannes 2027 征集：202
@@ -742,7 +814,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gossip-goblin-competition-showrunner-in-17e96c@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Deadline: Gossip Goblin Competition（Showrunner）：总奖金 $20
@@ -767,8 +839,57 @@ DESCRIPTION:Gossip Goblin Competition（Showrunner）：总奖金 $20\,000
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:festival-ai-2027-12a5c7@take.hk
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: 香港科大第三届 AI 电影节免费征集：2027 年
+  2 月 28 日截止，须附流程说明
+DESCRIPTION:https://take.hk/en/opportunities/festival-ai-2027-12a5c7/\nOffi
+ cial: https://aiff.hkust.edu.hk/\nDeadline date as listed on Take\; timezo
+ ne status: timezone_unknown. Verify rules and deadline on the official pag
+ e.
+URL:https://take.hk/en/opportunities/festival-ai-2027-12a5c7/
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:香港科大第三届 AI 电影节免费征集：2027 年 2 月
+  28 日截止，须附流程说明
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:香港科大第三届 AI 电影节免费征集：2027 年 2 月
+  28 日截止，须附流程说明
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-f1141e@take.hk
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: 第2届日中国际动画AI电影节征集：四部门最
+ 高奖金100万日元
+DESCRIPTION:https://take.hk/en/opportunities/festival-f1141e/\nOfficial: ht
+ tps://koubo.jp/contest/428384\nDeadline date as listed on Take\; timezone 
+ status: timezone_unknown. Verify rules and deadline on the official page.
+URL:https://take.hk/en/opportunities/festival-f1141e/
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:第2届日中国际动画AI电影节征集：四部门最高奖
+ 金100万日元
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:第2届日中国际动画AI电影节征集：四部门最高奖
+ 金100万日元
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sapporo-international-ai-film-festival-2ea4c5@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: 札幌国际 AI 电影节征集：$10/部，2027 年 2 
@@ -794,7 +915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:euchina-film-festival-ai-cinema-future-153e43@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: 中国—欧盟电影节 AI 单元全球征集：免费
@@ -820,7 +941,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-play-international-film-festival-madrid-7b49e3@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Deadline: IA Play 马德里 AI 电影节征集：€6/部，现金
@@ -847,7 +968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ssff-asia-2027-9de57a@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: SSFF & ASIA 2027 竖屏奖扩围征集：奖金 50 万日
@@ -873,7 +994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runway-ai-festival-2027-film-track-grand-e6fdbe@take.hk
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Deadline: Runway AI Festival 2027 Film Track：Grand Prix $50\,000
