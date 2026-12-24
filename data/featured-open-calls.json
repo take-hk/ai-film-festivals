@@ -1,7 +1,7 @@
 {
   "schema": "take-ai-film-festivals-featured/v1",
   "source": "https://take.hk/api/home-bundle.json?lang=en",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "count": 0,
   "items": []
 }
