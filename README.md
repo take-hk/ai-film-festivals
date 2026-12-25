@@ -6,7 +6,7 @@
 > - **Recurring Festival Submission Library (35 festivals)**: [take.hk/en/opportunities/library/](https://take.hk/en/opportunities/library/)
 > - **Live Subscribable Calendar (.ics)**: [`https://take.hk/en/opportunities.ics`](https://take.hk/en/opportunities.ics) (or mirror [`calendar/ai-film-festivals.ics`](./calendar/ai-film-festivals.ics))
 > - **Public JSON API**: [`https://take.hk/api/opportunities.json`](https://take.hk/api/opportunities.json)
-> - **Data snapshot**: `2026-12-24` · **Active open calls**: `51` (`2` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `39`
+> - **Data snapshot**: `2026-12-25` · **Active open calls**: `59` (`2` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `40`
 
 ---
 
@@ -20,14 +20,20 @@ https://take.hk/en/opportunities.ics
 
 ---
 
-## 1. Featured Verified Open Calls & Prize Pools (0)
+## 1. Featured Verified Open Calls & Prize Pools (6)
 
 | Event / Contest | Prize Pool | Entry Fee | Deadline | Location | Verified | Official |
 |---|---|---|---|---|---|---|
+| **Magnific Santa Auditions (Magnific × Kling)** | US$50,000 cash | Free | 12/25 per Magnific submission time (official site) | online | 2026-12-15 | [Apply →](https://www.magnific.com/santa-auditions) |
+| **ReelFlix AI Microdrama / AI Series Competition** | $100,000 + 5×$1,000 | Free | 12/31 (timezone TBC) | online | 2026-12-15 | [Apply →](https://reelflix.app/competition) |
+| **Chroma Awards Season 2** | $450,000+ combined total | Free | 2027-01-07 23:45 PT | online (submit.chromaawards.com) | 2026-12-15 | [Apply →](https://submit.chromaawards.com/) |
+| **Napoli AI Film Festival 2027** | to verify | to verify (FilmFreeway) | 2027-01-10 (timezone TBC) | Naples, Italy | 2026-12-15 | [Apply →](https://www.napoliaifilmfestival.com/competition/) |
+| **Flick AI Film Festival** | Best Film $10,000 + category prizes | Free | 2027-01-15 23:59 PT | online | 2026-12-15 | [Apply →](https://flick.art/festival) |
+| **Cascade Greenlight** | $100,000 official prize pool | Free | 2027-01-19 23:59 GST | online | 2026-12-15 | [Apply →](https://cascadestudio.ai/competition) |
 
 ---
 
-## 2. All Active Open Calls & Contests (51)
+## 2. All Active Open Calls & Contests (59)
 
 Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-open.csv) · [`data/opportunities.json`](./data/opportunities.json) · [Live Board](https://take.hk/en/opportunities/)
 
@@ -35,7 +41,6 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 
 | Title | Category | Deadline | Fee Status | Official | TAKE.HK Page |
 |---|---|---|---|---|---|
-| “Boundless Creativity” AI Film Contest closing soon: closes at 15:59 UTC on December 24 | Contests & Open Calls | 2026-12-24 | TBC (unverified) | [Official](https://x.com/buildsoon/status/2135378322897183221) | [Details →](https://take.hk/en/opportunities/ai-utc-5fa056/) |
 | Magnific Santa Auditions: $50,000 prize pool, closes Dec 25 | Platform Contests | 2026-12-25 (tz TBC) | TBC (unverified) | [Official](https://www.magnific.com/santa-auditions) | [Details →](https://take.hk/en/opportunities/magnific-santa-auditions-545837/) |
 | Kling 4.5 Preview Action Film Challenge: $25,000 plus 700,000 credits, closes Dec 28 | Platform Contests | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://x.com/Kling_ai/status/2134119322087825701) | [Details →](https://take.hk/en/opportunities/kling45-action-1219/) |
 | Kyoto Cinematica call for entries: Extended deadline December 28 (includes AI Film category) | Film Festivals | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://kyotocinematica.com/) | [Details →](https://take.hk/en/opportunities/kyoto-cinematica-fc2f56/) |
@@ -47,10 +52,13 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | Berlin AI Film Festival 2nd edition call: Extended deadline December 31 | Film Festivals | 2026-12-31 (tz TBC) | TBC (unverified) | [Official](https://filmfreeway.com/AIBerlin) | [Details →](https://take.hk/en/opportunities/berlin-ai-film-festival-c3eebe/) |
 | ReelFlix AI Series Competition: $105,000, closes Dec 31 | Platform Contests | 2026-12-31 (tz TBC) | TBC (unverified) | [Official](https://reelflix.app/competition) | [Details →](https://take.hk/en/opportunities/reelflix-ai-series-competition-closes-dec-f85079/) |
 | OMNI TOKYO 2027 call: free entry, over ¥500,000 in total prizes, closes January 1, 2027 | Film Festivals | 2027-01-01 (tz TBC) | TBC (unverified) | [Official](https://omnitokyo.com/2027) | [Details →](https://take.hk/en/opportunities/omni-international-ai-film-festival-tokyo-3f8914/) |
+| Argil视频黑客松开启：30秒电影、10名胜者分4500美元奖金 _(orig.)_ | Contests & Open Calls | 2027-01-04 (tz TBC) | TBC (unverified) | [Official](https://x.com/argildotai/status/2135746606662337008) | [Details →](https://take.hk/en/opportunities/argil-eb80fd/) |
 | PixVerse V7 Christmas prompt call: share prompts to the prompt library, first place wins $250 | Contests & Open Calls | 2027-01-04 (tz TBC) | TBC (unverified) | [Official](https://x.com/PixVerse/status/2133132539598692481) | [Details →](https://take.hk/en/opportunities/pixverse-v7-5d6ca3/) |
+| Arena Zero竞赛开启：5至15分钟剧集争5万美元大奖 _(orig.)_ | Contests & Open Calls | 2027-01-05 (tz TBC) | TBC (unverified) | [Official](https://x.com/higgsfield_ai/status/2135858316962361745) | [Details →](https://take.hk/en/opportunities/arena-zero-ecc5d4/) |
 | Chroma Awards Season 2 opens, with over $450,000 in cash prizes | Contests & Open Calls | 2027-01-07 (tz TBC) | TBC (unverified) | [Official](https://x.com/magnific/status/2116496744490094763) | [Details →](https://take.hk/en/opportunities/chroma-awards-6e2fbd/) |
 | 首届AIMMOVIE AI电影奖征集5至30分钟作品，2027年1月10日截止 _(orig.)_ | Film Festivals | 2027-01-10 (tz TBC) | TBC (unverified) | [Official](https://studioaim.co.kr/en/media/6b29dc8606c99c0554c070b7) | [Details →](https://take.hk/en/opportunities/aimmovie-20c754/) |
 | Napoli AI Film Festival call: closes January 10, 2027 (official website terms) | Film Festivals | 2027-01-10 (tz TBC) | TBC (unverified) | [Official](https://www.napoliaifilmfestival.com/competition/) | [Details →](https://take.hk/en/opportunities/napoli-ai-film-festival-81a77c/) |
+| 釜山短片节新设AI竞赛：2027年1月11日截止，AI奖300万韩元 _(orig.)_ | Film Festivals | 2027-01-11 (tz TBC) | TBC (unverified) | [Official](https://www.bisff.org/eng/page?pid=recruitment01) | [Details →](https://take.hk/en/opportunities/festival-ai-0ae16a/) |
 | Cuddler AI Short Film Award open for entries: $1,500 top prize, any genre, deadline January 13 | Other Opportunities | 2027-01-13 (tz TBC) | TBC (unverified) | [Official](https://x.com/CuddlerAI/status/2132437972263784700) | [Details →](https://take.hk/en/opportunities/cuddler-ai-d84da8/) |
 | Alibaba Cloud AI Film Award cash prize pool of RMB 1.2 million: HappyWan works due January 14 | Film Festivals | 2027-01-14 (tz TBC) | TBC (unverified) | [Official](https://x.com/buildsoon/status/2134955789143937068) | [Details →](https://take.hk/en/opportunities/ai-happywan-80ff44/) |
 | Migoo × Wan same-prompt contest: $5,000 prize pool, closes Jan 14, 2027 (PT) | Platform Contests | 2027-01-14 (tz TBC) | TBC (unverified) | [Official](https://x.com/MigooAI/status/2133854883740827847) | [Details →](https://take.hk/en/opportunities/migoo-wan-same-prompt-contest-8be004/) |
@@ -59,7 +67,9 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | Cascade Greenlight: $65,000 cash, closes Jan 19, 2027 (mainland China excluded) | Platform Contests | 2027-01-19 | TBC (unverified) | [Official](https://cascadestudio.ai/competition) | [Details →](https://take.hk/en/opportunities/cascade-greenlight-cash-closes-jan-2027-1f2986/) |
 | Holiday AI film and TV call deadlines: 26 deadlines from December 20 to January 21 | Contests & Open Calls | 2027-01-21 (tz TBC) | TBC (unverified) | [Official](https://aifilmcontests.com/topics/ai-film-contests-closing-over-the-holidays-2026) | [Details →](https://take.hk/en/opportunities/contest-ai-066544/) |
 | Louisa AI Film Challenge open for entries: deadline January 21, 2027 | Contests & Open Calls | 2027-01-21 (tz TBC) | TBC (unverified) | [Official](https://x.com/kuo_chesterkuo/status/2135258737250046396) | [Details →](https://take.hk/en/opportunities/louisa-ai-04a7f5/) |
+| Dreamina AI新章电影赛开启：征集至2027年1月22日 _(orig.)_ | Contests & Open Calls | 2027-01-22 (tz TBC) | TBC (unverified) | [Official](https://x.com/dreamina_ai/status/2136065222725226716) | [Details →](https://take.hk/en/opportunities/dreamina-ai-de9fc3/) |
 | Chicago AI Film Festival 2027 call for entries: free before December 31, final deadline January 31, 2027 | Film Festivals | 2027-01-31 (tz TBC) | TBC (unverified) | [Official](https://filmfreeway.com/PlaygroundPastime_Chicago) | [Details →](https://take.hk/en/opportunities/chicago-ai-film-festival-231959/) |
+| 第五届科幻星球大赛开启征集：新增生成式AI主题短片赛道 _(orig.)_ | Contests & Open Calls | 2027-01-31 (tz TBC) | TBC (unverified) | [Official](https://www.wcia.com/business/press-releases/ein-presswire/964514565/5th-science-fiction-planet-competition-opens-for-entries-worldwide/) | [Details →](https://take.hk/en/opportunities/contest-ai-0a9b7c/) |
 | Curtas Vila do Conde is an Oscar-qualifying festival, €25 entry until January 31 (deadline to be rechecked) | Film Festivals | 2027-01-31 (tz TBC) | TBC (unverified) | [Official](https://filmfreeway.com/curtasviladoconde/) | [Details →](https://take.hk/en/opportunities/curtas-vila-do-conde-7013e2/) |
 | NEXMUSE AI Music Video Contest: ₩21,000,000 pool, closes Jan 31, 2027 | Platform Contests | 2027-01-31 | TBC (unverified) | [Official](https://nexmuse.kr) | [Details →](https://take.hk/en/opportunities/nexmuse-ai-music-video-contest-pool-closes-e1687c/) |
 | "Eizo Sakka 100-nin 2027" call opens: works released in 2026–2027 eligible, vertical format accepted | Contests & Open Calls | 2027-02-03 (tz TBC) | TBC (unverified) | [Official](https://x.com/VookJp/status/2133502472677429258) | [Details →](https://take.hk/en/opportunities/contest-2026-2027-f23042/) |
@@ -77,7 +87,9 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | IA Play Madrid AI film festival call: €6 per film, €1,200 in total cash prizes, closes March 30, 2027 | Film Festivals | 2027-03-30 (tz TBC) | TBC (unverified) | [Official](https://devfm.festhome.com/festival/ia-play-international-film-festival-madrid) | [Details →](https://take.hk/en/opportunities/ia-play-international-film-festival-madrid-7b49e3/) |
 | SSFF & ASIA 2027 vertical award expanded call: 500,000 yen prize, view and follower counts not considered | Contests & Open Calls | 2027-03-31 (tz TBC) | TBC (unverified) | [Official](https://www.prnewswire.com/news-releases/oscar-qualifying-ssff--asia-2027-launches-expanded-cyberagent-vertical-award-for-creators--cast-302968731.html) | [Details →](https://take.hk/en/opportunities/ssff-asia-2027-9de57a/) |
 | Runway AI Festival 2027 Film Track: $50,000 Grand Prix, closes Apr 5, 2027 | Platform Contests | 2027-04-05 | TBC (unverified) | [Official](https://aif.runway.com/) | [Details →](https://take.hk/en/opportunities/runway-ai-festival-2027-film-track-grand-e6fdbe/) |
+| ADC大赛与CapCut AI活动：报名可申请30000积分跑Seedance 2.5 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/milesfroqx/status/2135886898971525255) | [Details →](https://take.hk/en/opportunities/adccapcut-ai-e87ebd/) |
 | Inaugural M.AI International AI Short Film Festival screens 100 shorts December 18–20 in Cagliari, Sardinia: selected from 2,896 submissions | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://www.awn.com/news/inaugural-mai-festival-brings-100-ai-made-shorts-sardinia) | [Details →](https://take.hk/en/opportunities/festival-ai-6f57fa/) |
+| AI电影节清单12月25日更新：新增9件、更新2件并列截止日 _(orig.)_ | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/KoichiMiwa/status/2136237355891843541) | [Details →](https://take.hk/en/opportunities/festival-bee444/) |
 | FIRST SHOT launches AI animation call: funding, voice casting, promotion and production support | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/firstshot_kaka/status/2131584843850944736) | [Details →](https://take.hk/en/opportunities/first-shot-ai-902386/) |
 | Genesis.exe global AI short film challenge launches: winning works to air on VIU | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/Imaginary_Ones/status/2128046064481788093) | [Details →](https://take.hk/en/opportunities/genesis-exe-ai-viu-5b8d35/) |
 | GENIRVA AI music video call opens | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/TheRealSenzu/status/2124491630577070254) | [Details →](https://take.hk/en/opportunities/genirva-ai-7f3bb5/) |
@@ -86,6 +98,8 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | JSFILMZ AI short film challenge returns: hospital theme, 1-minute limit, dialogue required | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/JSFILMZ0412/status/2127682334560338138) | [Details →](https://take.hk/en/opportunities/jsfilmz-ai-7f8f92/) |
 | OiiOii teams up with Kling 4.5 Preview to launch a global animation competition with a million in cash | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://news.pedaily.cn/202612/573508.shtml) | [Details →](https://take.hk/en/opportunities/oiioiikling-preview-fcf12d/) |
 | Runway AI Film Festival 2027 returns: screenings in New York, Los Angeles and Tokyo, submissions open | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/runwayml/status/2123098732770263485) | [Details →](https://take.hk/en/opportunities/runway-ai-2027-81c48c/) |
+| Tripo H3.5创作者挑战开启：奖品含3D打印机与1000美元 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/tripoai/status/2135903297210827238) | [Details →](https://take.hk/en/opportunities/tripo-h3-7823a7/) |
+| Vidu×阿里云AI电影奖开启：称奖金达数百万美元 _(orig.)_ | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/ViduAI_official/status/2135720588845228445) | [Details →](https://take.hk/en/opportunities/viduai-e5cb73/) |
 
 ---
 
