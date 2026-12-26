@@ -1,24 +1,9 @@
 {
   "schema": "take-ai-film-festivals-featured/v1",
   "source": "https://take.hk/api/home-bundle.json?lang=en",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "count": 6,
   "items": [
-    {
-      "id": "fest-007",
-      "name": "Magnific Santa Auditions (Magnific × Kling)",
-      "status": "open",
-      "verified": true,
-      "deadline_iso": "2026-12-25",
-      "deadline_display": "12/25 per Magnific submission time (official site)",
-      "entry_fee": "Free",
-      "free": true,
-      "prize": "US$50,000 cash",
-      "prize_usd": 50000,
-      "location": "online",
-      "official_url": "https://www.magnific.com/santa-auditions",
-      "checked_at": "2026-12-15"
-    },
     {
       "id": "fest-008",
       "name": "ReelFlix AI Microdrama / AI Series Competition",
@@ -92,6 +77,21 @@
       "prize_usd": 100000,
       "location": "online",
       "official_url": "https://cascadestudio.ai/competition",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "fest-016",
+      "name": "EU–China Film Festival AI Film Call 2027",
+      "status": "open",
+      "verified": true,
+      "deadline_iso": "2027-03-15",
+      "deadline_display": "2027-03-15 23:59 CET",
+      "entry_fee": "Free",
+      "free": true,
+      "prize": "18×€1,000 · No entry fee",
+      "prize_usd": 0,
+      "location": "EU–China / global call",
+      "official_url": "https://www.eucnff.com/ai-cinema/call-for-entries-en/",
       "checked_at": "2026-12-15"
     }
   ]

@@ -6,7 +6,7 @@
 > - **Recurring Festival Submission Library (35 festivals)**: [take.hk/en/opportunities/library/](https://take.hk/en/opportunities/library/)
 > - **Live Subscribable Calendar (.ics)**: [`https://take.hk/en/opportunities.ics`](https://take.hk/en/opportunities.ics) (or mirror [`calendar/ai-film-festivals.ics`](./calendar/ai-film-festivals.ics))
 > - **Public JSON API**: [`https://take.hk/api/opportunities.json`](https://take.hk/api/opportunities.json)
-> - **Data snapshot**: `2026-12-25` · **Active open calls**: `59` (`2` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `40`
+> - **Data snapshot**: `2026-12-26` · **Active open calls**: `61` (`2` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `39`
 
 ---
 
@@ -24,16 +24,16 @@ https://take.hk/en/opportunities.ics
 
 | Event / Contest | Prize Pool | Entry Fee | Deadline | Location | Verified | Official |
 |---|---|---|---|---|---|---|
-| **Magnific Santa Auditions (Magnific × Kling)** | US$50,000 cash | Free | 12/25 per Magnific submission time (official site) | online | 2026-12-15 | [Apply →](https://www.magnific.com/santa-auditions) |
 | **ReelFlix AI Microdrama / AI Series Competition** | $100,000 + 5×$1,000 | Free | 12/31 (timezone TBC) | online | 2026-12-15 | [Apply →](https://reelflix.app/competition) |
 | **Chroma Awards Season 2** | $450,000+ combined total | Free | 2027-01-07 23:45 PT | online (submit.chromaawards.com) | 2026-12-15 | [Apply →](https://submit.chromaawards.com/) |
 | **Napoli AI Film Festival 2027** | to verify | to verify (FilmFreeway) | 2027-01-10 (timezone TBC) | Naples, Italy | 2026-12-15 | [Apply →](https://www.napoliaifilmfestival.com/competition/) |
 | **Flick AI Film Festival** | Best Film $10,000 + category prizes | Free | 2027-01-15 23:59 PT | online | 2026-12-15 | [Apply →](https://flick.art/festival) |
 | **Cascade Greenlight** | $100,000 official prize pool | Free | 2027-01-19 23:59 GST | online | 2026-12-15 | [Apply →](https://cascadestudio.ai/competition) |
+| **EU–China Film Festival AI Film Call 2027** | 18×€1,000 · No entry fee | Free | 2027-03-15 23:59 CET | EU–China / global call | 2026-12-15 | [Apply →](https://www.eucnff.com/ai-cinema/call-for-entries-en/) |
 
 ---
 
-## 2. All Active Open Calls & Contests (59)
+## 2. All Active Open Calls & Contests (61)
 
 Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-open.csv) · [`data/opportunities.json`](./data/opportunities.json) · [Live Board](https://take.hk/en/opportunities/)
 
@@ -41,7 +41,6 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 
 | Title | Category | Deadline | Fee Status | Official | TAKE.HK Page |
 |---|---|---|---|---|---|
-| Magnific Santa Auditions: $50,000 prize pool, closes Dec 25 | Platform Contests | 2026-12-25 (tz TBC) | TBC (unverified) | [Official](https://www.magnific.com/santa-auditions) | [Details →](https://take.hk/en/opportunities/magnific-santa-auditions-545837/) |
 | Kling 4.5 Preview Action Film Challenge: $25,000 plus 700,000 credits, closes Dec 28 | Platform Contests | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://x.com/Kling_ai/status/2134119322087825701) | [Details →](https://take.hk/en/opportunities/kling45-action-1219/) |
 | Kyoto Cinematica call for entries: Extended deadline December 28 (includes AI Film category) | Film Festivals | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://kyotocinematica.com/) | [Details →](https://take.hk/en/opportunities/kyoto-cinematica-fc2f56/) |
 | Silicon Valley AI Film Festival: free Audience Choice Award entries through December 28 | Film Festivals | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://www.svaiff.com/news) | [Details →](https://take.hk/en/opportunities/silicon-valley-ai-film-festival-285c52/) |
@@ -60,6 +59,7 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | Napoli AI Film Festival call: closes January 10, 2027 (official website terms) | Film Festivals | 2027-01-10 (tz TBC) | TBC (unverified) | [Official](https://www.napoliaifilmfestival.com/competition/) | [Details →](https://take.hk/en/opportunities/napoli-ai-film-festival-81a77c/) |
 | 釜山短片节新设AI竞赛：2027年1月11日截止，AI奖300万韩元 _(orig.)_ | Film Festivals | 2027-01-11 (tz TBC) | TBC (unverified) | [Official](https://www.bisff.org/eng/page?pid=recruitment01) | [Details →](https://take.hk/en/opportunities/festival-ai-0ae16a/) |
 | Cuddler AI Short Film Award open for entries: $1,500 top prize, any genre, deadline January 13 | Other Opportunities | 2027-01-13 (tz TBC) | TBC (unverified) | [Official](https://x.com/CuddlerAI/status/2132437972263784700) | [Details →](https://take.hk/en/opportunities/cuddler-ai-d84da8/) |
+| 三项海外AI影像竞赛截止日汇总：Arena Zero、Vidu长片与Tripo先后截止 _(orig.)_ | Contests & Open Calls | 2027-01-14 (tz TBC) | TBC (unverified) | [Official](https://x.com/hypecheck_kr/status/2136259815219593477) | [Details →](https://take.hk/en/opportunities/ai-arena-zerovidutripo-040e03/) |
 | Alibaba Cloud AI Film Award cash prize pool of RMB 1.2 million: HappyWan works due January 14 | Film Festivals | 2027-01-14 (tz TBC) | TBC (unverified) | [Official](https://x.com/buildsoon/status/2134955789143937068) | [Details →](https://take.hk/en/opportunities/ai-happywan-80ff44/) |
 | Migoo × Wan same-prompt contest: $5,000 prize pool, closes Jan 14, 2027 (PT) | Platform Contests | 2027-01-14 (tz TBC) | TBC (unverified) | [Official](https://x.com/MigooAI/status/2133854883740827847) | [Details →](https://take.hk/en/opportunities/migoo-wan-same-prompt-contest-8be004/) |
 | Flick AI Film Festival 2027 call: free entry, $27,500 prize pool, closes January 15, 2027 | Film Festivals | 2027-01-15 (tz TBC) | TBC (unverified) | [Official](https://flick.art/festival) | [Details →](https://take.hk/en/opportunities/flick-ai-film-festival-2027-4f7a69/) |
@@ -82,6 +82,7 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | 2nd Japan–China International Animation AI Film Festival call: top prize ¥1,000,000 across four divisions | Film Festivals | 2027-02-28 (tz TBC) | TBC (unverified) | [Official](https://koubo.jp/contest/428384) | [Details →](https://take.hk/en/opportunities/festival-f1141e/) |
 | Sapporo International AI Film Festival call: $10 per film, closes February 28, 2027, submissions open in December | Film Festivals | 2027-02-28 (tz TBC) | TBC (unverified) | [Official](https://www.sapporo-ai.com/en/submit.html) | [Details →](https://take.hk/en/opportunities/sapporo-international-ai-film-festival-2ea4c5/) |
 | Hong Kong AI Film Festival 2027 entries open: window through March 1, 2027, no premiere required | Film Festivals | 2027-03-01 (tz TBC) | TBC (unverified) | [Official](https://www.hkaiiff.org/en/festival/2027/entry-guide) | [Details →](https://take.hk/en/opportunities/festival-ai-2027-ce7542/) |
+| ADC 106th x CapCut AI 'The Solo Agency': free to enter, $36,000 in prizes, closes Mar 5, 2027 | Platform Contests | 2027-03-05 (tz TBC) | TBC (unverified) | [Official](https://adcawards.org/ai-filmmaking-capcut-ai/) | [Details →](https://take.hk/en/opportunities/adc-106-capcut-ai-1225/) |
 | China–EU Film Festival AI section global call: free entry, €18,000 in total prizes, closes March 15, 2027 | Film Festivals | 2027-03-15 (tz TBC) | TBC (unverified) | [Official](https://www.eucnff.com/ai-cinema/call-for-entries/) | [Details →](https://take.hk/en/opportunities/euchina-film-festival-ai-cinema-future-153e43/) |
 | 布鲁塞尔中欧电影节AI单元免费征集：18个名额各1000欧元，3月15日截止 _(orig.)_ | Film Festivals | 2027-03-15 (tz TBC) | TBC (unverified) | [Official](https://eugfa.org/briefing/eu-china-ai-film-call) | [Details →](https://take.hk/en/opportunities/festival-ai-2a780a/) |
 | IA Play Madrid AI film festival call: €6 per film, €1,200 in total cash prizes, closes March 30, 2027 | Film Festivals | 2027-03-30 (tz TBC) | TBC (unverified) | [Official](https://devfm.festhome.com/festival/ia-play-international-film-festival-madrid) | [Details →](https://take.hk/en/opportunities/ia-play-international-film-festival-madrid-7b49e3/) |
@@ -99,6 +100,7 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | OiiOii teams up with Kling 4.5 Preview to launch a global animation competition with a million in cash | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://news.pedaily.cn/202612/573508.shtml) | [Details →](https://take.hk/en/opportunities/oiioiikling-preview-fcf12d/) |
 | Runway AI Film Festival 2027 returns: screenings in New York, Los Angeles and Tokyo, submissions open | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/runwayml/status/2123098732770263485) | [Details →](https://take.hk/en/opportunities/runway-ai-2027-81c48c/) |
 | Tripo H3.5创作者挑战开启：奖品含3D打印机与1000美元 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/tripoai/status/2135903297210827238) | [Details →](https://take.hk/en/opportunities/tripo-h3-7823a7/) |
+| Tripothon S1.5开发更新征集：称每条合格更新10美元、每队上限200美元 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/tripoai/status/2136144946076029067) | [Details →](https://take.hk/en/opportunities/tripothon-s1-3d6a06/) |
 | Vidu×阿里云AI电影奖开启：称奖金达数百万美元 _(orig.)_ | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/ViduAI_official/status/2135720588845228445) | [Details →](https://take.hk/en/opportunities/viduai-e5cb73/) |
 
 ---
