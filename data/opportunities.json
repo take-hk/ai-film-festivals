@@ -1,9 +1,9 @@
 {
   "schema": "take-ai-film-festivals-opportunities/v1",
   "source": "https://take.hk/api/opportunities.json",
-  "updated": "2026-12-26",
-  "count": 63,
-  "open_count": 61,
+  "updated": "2026-12-28",
+  "count": 68,
+  "open_count": 65,
   "items": [
     {
       "slug": "kling45-action-1219",
@@ -63,6 +63,25 @@
       "take_url_zh": "https://take.hk/opportunities/silicon-valley-ai-film-festival-285c52/"
     },
     {
+      "slug": "tapnow-0ce0a6",
+      "title": "TapNow日本招募校园大使",
+      "title_en": null,
+      "title_original": "TapNow日本招募校园大使",
+      "is_english_translated": false,
+      "category": "Distribution & Calls",
+      "status": "open",
+      "deadline": "2026-12-28",
+      "deadline_at": "2026-12-28",
+      "deadline_tz_status": "timezone_unknown",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-22",
+      "official_url": "https://x.com/TapNow_JP/status/2135288056387407880",
+      "take_url_en": "https://take.hk/en/opportunities/tapnow-0ce0a6/",
+      "take_url_zh": "https://take.hk/opportunities/tapnow-0ce0a6/"
+    },
+    {
       "slug": "tapnow-5d5be0",
       "title": "TapNow AI sports animation contest: 30-second to 3-minute originals, closes Dec 28",
       "title_en": "TapNow AI sports animation contest: 30-second to 3-minute originals, closes Dec 28",
@@ -80,6 +99,25 @@
       "official_url": "https://x.com/TapNow_JP/status/2132437466280010212",
       "take_url_en": "https://take.hk/en/opportunities/tapnow-5d5be0/",
       "take_url_zh": "https://take.hk/opportunities/tapnow-5d5be0/"
+    },
+    {
+      "slug": "tripo-h3-67af83",
+      "title": "Tripo H3.5创作者挑战公布投稿方式与截止时间",
+      "title_en": null,
+      "title_original": "Tripo H3.5创作者挑战公布投稿方式与截止时间",
+      "is_english_translated": false,
+      "category": "Contests & Open Calls",
+      "status": "open",
+      "deadline": "2026-12-28",
+      "deadline_at": "2026-12-28T08:00:00+00:00",
+      "deadline_tz_status": "stated_utc",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-24",
+      "official_url": "https://x.com/tripoai/status/2135903297974215134",
+      "take_url_en": "https://take.hk/en/opportunities/tripo-h3-67af83/",
+      "take_url_zh": "https://take.hk/opportunities/tripo-h3-67af83/"
     },
     {
       "slug": "dobogo-ai-2c7efa",
@@ -156,6 +194,25 @@
       "official_url": "https://filmfreeway.com/AIBerlin",
       "take_url_en": "https://take.hk/en/opportunities/berlin-ai-film-festival-c3eebe/",
       "take_url_zh": "https://take.hk/opportunities/berlin-ai-film-festival-c3eebe/"
+    },
+    {
+      "slug": "festival-ai-5c9bf8",
+      "title": "首尔惠斯勒影展新设AI竞赛，早鸟档12月31日截止",
+      "title_en": null,
+      "title_original": "首尔惠斯勒影展新设AI竞赛，早鸟档12月31日截止",
+      "is_english_translated": false,
+      "category": "Film Festivals",
+      "status": "open",
+      "deadline": "2026-12-31",
+      "deadline_at": "2026-12-31",
+      "deadline_tz_status": "timezone_unknown",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-26",
+      "official_url": "https://filmfreeway.com/SWFF",
+      "take_url_en": "https://take.hk/en/opportunities/festival-ai-5c9bf8/",
+      "take_url_zh": "https://take.hk/opportunities/festival-ai-5c9bf8/"
     },
     {
       "slug": "reelflix-ai-series-competition-closes-dec-f85079",
@@ -251,6 +308,25 @@
       "official_url": "https://x.com/higgsfield_ai/status/2135858316962361745",
       "take_url_en": "https://take.hk/en/opportunities/arena-zero-ecc5d4/",
       "take_url_zh": "https://take.hk/opportunities/arena-zero-ecc5d4/"
+    },
+    {
+      "slug": "higgsfield-arena-zero-89c7b4",
+      "title": "Higgsfield Arena Zero 征集开启：原创单集奖金 5 万美元",
+      "title_en": null,
+      "title_original": "Higgsfield Arena Zero 征集开启：原创单集奖金 5 万美元",
+      "is_english_translated": false,
+      "category": "Contests & Open Calls",
+      "status": "open",
+      "deadline": "2027-01-06",
+      "deadline_at": "2027-01-06",
+      "deadline_tz_status": "timezone_unknown",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-25",
+      "official_url": "https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original",
+      "take_url_en": "https://take.hk/en/opportunities/higgsfield-arena-zero-89c7b4/",
+      "take_url_zh": "https://take.hk/opportunities/higgsfield-arena-zero-89c7b4/"
     },
     {
       "slug": "chroma-awards-6e2fbd",
@@ -918,6 +994,25 @@
       "take_url_zh": "https://take.hk/opportunities/adccapcut-ai-e87ebd/"
     },
     {
+      "slug": "contest-2026-ai-4bc77d",
+      "title": "静冈国际映像创意挑战 2026 生成 AI 部门征集开启：15 秒起投",
+      "title_en": null,
+      "title_original": "静冈国际映像创意挑战 2026 生成 AI 部门征集开启：15 秒起投",
+      "is_english_translated": false,
+      "category": "Contests & Open Calls",
+      "status": "open",
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_tz_status": "no_deadline",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-26",
+      "official_url": "https://koubo.jp/press-release/prtimes/c171338_r4",
+      "take_url_en": "https://take.hk/en/opportunities/contest-2026-ai-4bc77d/",
+      "take_url_zh": "https://take.hk/opportunities/contest-2026-ai-4bc77d/"
+    },
+    {
       "slug": "festival-ai-6f57fa",
       "title": "Inaugural M.AI International AI Short Film Festival screens 100 shorts December 18–20 in Cagliari, Sardinia: selected from 2,896 submissions",
       "title_en": "Inaugural M.AI International AI Short Film Festival screens 100 shorts December 18–20 in Cagliari, Sardinia: selected from 2,896 submissions",
@@ -1032,25 +1127,6 @@
       "take_url_zh": "https://take.hk/opportunities/h3image-miora-f94334/"
     },
     {
-      "slug": "higgsfield-18864c",
-      "title": "Higgsfield $100,000 hackathon drops $99 entry fee, now free to enter",
-      "title_en": "Higgsfield $100,000 hackathon drops $99 entry fee, now free to enter",
-      "title_original": "Higgsfield 十万美元黑客松取消 99 美元报名费，改为免费参赛",
-      "is_english_translated": true,
-      "category": "Contests & Open Calls",
-      "status": "open",
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_tz_status": "no_deadline",
-      "fee_status": "not_verified",
-      "fee_display": "TBC (unverified)",
-      "verified_at": null,
-      "listed_date": "2026-11-12",
-      "official_url": "https://x.com/sinofate/status/2120681901920829848",
-      "take_url_en": "https://take.hk/en/opportunities/higgsfield-18864c/",
-      "take_url_zh": "https://take.hk/opportunities/higgsfield-18864c/"
-    },
-    {
       "slug": "jsfilmz-ai-7f8f92",
       "title": "JSFILMZ AI short film challenge returns: hospital theme, 1-minute limit, dialogue required",
       "title_en": "JSFILMZ AI short film challenge returns: hospital theme, 1-minute limit, dialogue required",
@@ -1163,6 +1239,25 @@
       "official_url": "https://x.com/ViduAI_official/status/2135720588845228445",
       "take_url_en": "https://take.hk/en/opportunities/viduai-e5cb73/",
       "take_url_zh": "https://take.hk/opportunities/viduai-e5cb73/"
+    },
+    {
+      "slug": "higgsfield-18864c",
+      "title": "Higgsfield $100,000 hackathon drops $99 entry fee, now free to enter",
+      "title_en": "Higgsfield $100,000 hackathon drops $99 entry fee, now free to enter",
+      "title_original": "Higgsfield 十万美元黑客松取消 99 美元报名费，改为免费参赛",
+      "is_english_translated": true,
+      "category": "Contests & Open Calls",
+      "status": "stale",
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_tz_status": "no_deadline",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-11-12",
+      "official_url": "https://x.com/sinofate/status/2120681901920829848",
+      "take_url_en": "https://take.hk/en/opportunities/higgsfield-18864c/",
+      "take_url_zh": "https://take.hk/opportunities/higgsfield-18864c/"
     },
     {
       "slug": "mocaptyx-26afe9",
