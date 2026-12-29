@@ -6,7 +6,7 @@
 > - **Recurring Festival Submission Library (35 festivals)**: [take.hk/en/opportunities/library/](https://take.hk/en/opportunities/library/)
 > - **Live Subscribable Calendar (.ics)**: [`https://take.hk/en/opportunities.ics`](https://take.hk/en/opportunities.ics) (or mirror [`calendar/ai-film-festivals.ics`](./calendar/ai-film-festivals.ics))
 > - **Public JSON API**: [`https://take.hk/api/opportunities.json`](https://take.hk/api/opportunities.json)
-> - **Data snapshot**: `2026-12-28` · **Active open calls**: `65` (`3` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `39`
+> - **Data snapshot**: `2026-12-29` · **Active open calls**: `59` (`4` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `39`
 
 ---
 
@@ -33,7 +33,7 @@ https://take.hk/en/opportunities.ics
 
 ---
 
-## 2. All Active Open Calls & Contests (65)
+## 2. All Active Open Calls & Contests (59)
 
 Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-open.csv) · [`data/opportunities.json`](./data/opportunities.json) · [Live Board](https://take.hk/en/opportunities/)
 
@@ -41,12 +41,6 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 
 | Title | Category | Deadline | Fee Status | Official | TAKE.HK Page |
 |---|---|---|---|---|---|
-| Kling 4.5 Preview Action Film Challenge: $25,000 plus 700,000 credits, closes Dec 28 | Platform Contests | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://x.com/Kling_ai/status/2134119322087825701) | [Details →](https://take.hk/en/opportunities/kling45-action-1219/) |
-| Kyoto Cinematica call for entries: Extended deadline December 28 (includes AI Film category) | Film Festivals | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://kyotocinematica.com/) | [Details →](https://take.hk/en/opportunities/kyoto-cinematica-fc2f56/) |
-| Silicon Valley AI Film Festival: free Audience Choice Award entries through December 28 | Film Festivals | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://www.svaiff.com/news) | [Details →](https://take.hk/en/opportunities/silicon-valley-ai-film-festival-285c52/) |
-| TapNow日本招募校园大使 _(orig.)_ | Distribution & Calls | 2026-12-28 (tz TBC) | TBC (unverified) | [Official](https://x.com/TapNow_JP/status/2135288056387407880) | [Details →](https://take.hk/en/opportunities/tapnow-0ce0a6/) |
-| TapNow AI sports animation contest: 30-second to 3-minute originals, closes Dec 28 | Platform Contests | 2026-12-28 | TBC (unverified) | [Official](https://x.com/TapNow_JP/status/2132437466280010212) | [Details →](https://take.hk/en/opportunities/tapnow-5d5be0/) |
-| Tripo H3.5创作者挑战公布投稿方式与截止时间 _(orig.)_ | Contests & Open Calls | 2026-12-28 | TBC (unverified) | [Official](https://x.com/tripoai/status/2135903297974215134) | [Details →](https://take.hk/en/opportunities/tripo-h3-67af83/) |
 | Dobogó offers $30,000 for AI drama pilots, closing December 30: top 30 choose exclusive or not | Contests & Open Calls | 2026-12-30 (tz TBC) | TBC (unverified) | [Official](https://studio.dobogo.app/awards) | [Details →](https://take.hk/en/opportunities/dobogo-ai-2c7efa/) |
 | Kling 4.5 Preview Animation Challenge: $47,000 plus 1,100,000 credits, closes Dec 30 | Platform Contests | 2026-12-30 | TBC (unverified) | [Official](https://x.com/Kling_ai/status/2134212150147023008) | [Details →](https://take.hk/en/opportunities/kling45-animation-1219/) |
 | MetaMorph × TapNow Winter edition closes December 30: free entry, £500 champion's prize | Other Opportunities | 2026-12-30 (tz TBC) | TBC (unverified) | [Official](https://filmfreeway.com/MetaMorphxTapNow) | [Details →](https://take.hk/en/opportunities/metamorph-tapnow-c68889/) |
@@ -92,6 +86,7 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | IA Play Madrid AI film festival call: €6 per film, €1,200 in total cash prizes, closes March 30, 2027 | Film Festivals | 2027-03-30 (tz TBC) | TBC (unverified) | [Official](https://devfm.festhome.com/festival/ia-play-international-film-festival-madrid) | [Details →](https://take.hk/en/opportunities/ia-play-international-film-festival-madrid-7b49e3/) |
 | SSFF & ASIA 2027 vertical award expanded call: 500,000 yen prize, view and follower counts not considered | Contests & Open Calls | 2027-03-31 (tz TBC) | TBC (unverified) | [Official](https://www.prnewswire.com/news-releases/oscar-qualifying-ssff--asia-2027-launches-expanded-cyberagent-vertical-award-for-creators--cast-302968731.html) | [Details →](https://take.hk/en/opportunities/ssff-asia-2027-9de57a/) |
 | Runway AI Festival 2027 Film Track: $50,000 Grand Prix, closes Apr 5, 2027 | Platform Contests | 2027-04-05 | TBC (unverified) | [Official](https://aif.runway.com/) | [Details →](https://take.hk/en/opportunities/runway-ai-festival-2027-film-track-grand-e6fdbe/) |
+| 大疆天空之城影像大赛开赛：奖池超180万元，明确严禁 AI 生成画面参赛 _(orig.)_ | Contests & Open Calls | 2027-04-16 (tz TBC) | TBC (unverified) | [Official](https://article.photofans.cn/article-64096-1.html) | [Details →](https://take.hk/en/opportunities/contest-ai-04928a/) |
 | ADC大赛与CapCut AI活动：报名可申请30000积分跑Seedance 2.5 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/milesfroqx/status/2135886898971525255) | [Details →](https://take.hk/en/opportunities/adccapcut-ai-e87ebd/) |
 | 静冈国际映像创意挑战 2026 生成 AI 部门征集开启：15 秒起投 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://koubo.jp/press-release/prtimes/c171338_r4) | [Details →](https://take.hk/en/opportunities/contest-2026-ai-4bc77d/) |
 | Inaugural M.AI International AI Short Film Festival screens 100 shorts December 18–20 in Cagliari, Sardinia: selected from 2,896 submissions | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://www.awn.com/news/inaugural-mai-festival-brings-100-ai-made-shorts-sardinia) | [Details →](https://take.hk/en/opportunities/festival-ai-6f57fa/) |
@@ -99,7 +94,6 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | FIRST SHOT launches AI animation call: funding, voice casting, promotion and production support | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/firstshot_kaka/status/2131584843850944736) | [Details →](https://take.hk/en/opportunities/first-shot-ai-902386/) |
 | Genesis.exe global AI short film challenge launches: winning works to air on VIU | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/Imaginary_Ones/status/2128046064481788093) | [Details →](https://take.hk/en/opportunities/genesis-exe-ai-viu-5b8d35/) |
 | GENIRVA AI music video call opens | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/TheRealSenzu/status/2124491630577070254) | [Details →](https://take.hk/en/opportunities/genirva-ai-7f3bb5/) |
-| H3Image × Miora design contest launches: commercial and art tracks, gold prize 6,888 points | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/Hailuo_AI/status/2121269743479050250) | [Details →](https://take.hk/en/opportunities/h3image-miora-f94334/) |
 | JSFILMZ AI short film challenge returns: hospital theme, 1-minute limit, dialogue required | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/JSFILMZ0412/status/2127682334560338138) | [Details →](https://take.hk/en/opportunities/jsfilmz-ai-7f8f92/) |
 | OiiOii teams up with Kling 4.5 Preview to launch a global animation competition with a million in cash | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://news.pedaily.cn/202612/573508.shtml) | [Details →](https://take.hk/en/opportunities/oiioiikling-preview-fcf12d/) |
 | Runway AI Film Festival 2027 returns: screenings in New York, Los Angeles and Tokyo, submissions open | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/runwayml/status/2123098732770263485) | [Details →](https://take.hk/en/opportunities/runway-ai-2027-81c48c/) |
