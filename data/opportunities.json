@@ -1,7 +1,7 @@
 {
   "schema": "take-ai-film-festivals-opportunities/v1",
   "source": "https://take.hk/api/opportunities.json",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "count": 63,
   "open_count": 59,
   "items": [
@@ -329,25 +329,6 @@
       "take_url_zh": "https://take.hk/opportunities/ai-arena-zerovidutripo-040e03/"
     },
     {
-      "slug": "ai-happywan-80ff44",
-      "title": "Alibaba Cloud AI Film Award cash prize pool of RMB 1.2 million: HappyWan works due January 14",
-      "title_en": "Alibaba Cloud AI Film Award cash prize pool of RMB 1.2 million: HappyWan works due January 14",
-      "title_original": "阿里云 AI 电影奖现金奖池 120 万元：HappyWan 作品 1 月 14 日截止",
-      "is_english_translated": true,
-      "category": "Film Festivals",
-      "status": "open",
-      "deadline": "2027-01-14",
-      "deadline_at": "2027-01-14",
-      "deadline_tz_status": "timezone_unknown",
-      "fee_status": "not_verified",
-      "fee_display": "TBC (unverified)",
-      "verified_at": null,
-      "listed_date": "2026-12-21",
-      "official_url": "https://x.com/buildsoon/status/2134955789143937068",
-      "take_url_en": "https://take.hk/en/opportunities/ai-happywan-80ff44/",
-      "take_url_zh": "https://take.hk/opportunities/ai-happywan-80ff44/"
-    },
-    {
       "slug": "migoo-wan-same-prompt-contest-8be004",
       "title": "Migoo × Wan same-prompt contest: $5,000 prize pool, closes Jan 14, 2027 (PT)",
       "title_en": "Migoo × Wan same-prompt contest: $5,000 prize pool, closes Jan 14, 2027 (PT)",
@@ -536,6 +517,25 @@
       "official_url": "https://filmfreeway.com/curtasviladoconde/",
       "take_url_en": "https://take.hk/en/opportunities/curtas-vila-do-conde-7013e2/",
       "take_url_zh": "https://take.hk/opportunities/curtas-vila-do-conde-7013e2/"
+    },
+    {
+      "slug": "kursaal-ai-2027-8b61f1",
+      "title": "圣塞巴斯蒂安 Kursaal-AI 征集至 2027 年 1 月 31 日：短片 1 至 30 分钟，报名费 10 欧元",
+      "title_en": null,
+      "title_original": "圣塞巴斯蒂安 Kursaal-AI 征集至 2027 年 1 月 31 日：短片 1 至 30 分钟，报名费 10 欧元",
+      "is_english_translated": false,
+      "category": "Contests & Open Calls",
+      "status": "open",
+      "deadline": "2027-01-31",
+      "deadline_at": "2027-01-31",
+      "deadline_tz_status": "timezone_unknown",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-29",
+      "official_url": "https://filmmakers.festhome.com/en/festival/9862",
+      "take_url_en": "https://take.hk/en/opportunities/kursaal-ai-2027-8b61f1/",
+      "take_url_zh": "https://take.hk/opportunities/kursaal-ai-2027-8b61f1/"
     },
     {
       "slug": "nexmuse-ai-music-video-contest-pool-closes-e1687c",
@@ -937,6 +937,25 @@
       "take_url_zh": "https://take.hk/opportunities/festival-ai-6f57fa/"
     },
     {
+      "slug": "festival-ai-960546",
+      "title": "“中国故事”AI 影创产业高峰对话在杭州举行，青年计划与中欧影展 AI 单元征集同步发布",
+      "title_en": null,
+      "title_original": "“中国故事”AI 影创产业高峰对话在杭州举行，青年计划与中欧影展 AI 单元征集同步发布",
+      "is_english_translated": false,
+      "category": "Film Festivals",
+      "status": "open",
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_tz_status": "no_deadline",
+      "fee_status": "not_verified",
+      "fee_display": "TBC (unverified)",
+      "verified_at": null,
+      "listed_date": "2026-12-28",
+      "official_url": "https://www.visionvip.cn/article/8439",
+      "take_url_en": "https://take.hk/en/opportunities/festival-ai-960546/",
+      "take_url_zh": "https://take.hk/opportunities/festival-ai-960546/"
+    },
+    {
       "slug": "festival-bee444",
       "title": "AI电影节清单12月25日更新：新增9件、更新2件并列截止日",
       "title_en": null,
@@ -1106,25 +1125,6 @@
       "official_url": "https://x.com/tripoai/status/2136144946076029067",
       "take_url_en": "https://take.hk/en/opportunities/tripothon-s1-3d6a06/",
       "take_url_zh": "https://take.hk/opportunities/tripothon-s1-3d6a06/"
-    },
-    {
-      "slug": "viduai-e5cb73",
-      "title": "Vidu×阿里云AI电影奖开启：称奖金达数百万美元",
-      "title_en": null,
-      "title_original": "Vidu×阿里云AI电影奖开启：称奖金达数百万美元",
-      "is_english_translated": false,
-      "category": "Film Festivals",
-      "status": "open",
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_tz_status": "no_deadline",
-      "fee_status": "not_verified",
-      "fee_display": "TBC (unverified)",
-      "verified_at": null,
-      "listed_date": "2026-12-23",
-      "official_url": "https://x.com/ViduAI_official/status/2135720588845228445",
-      "take_url_en": "https://take.hk/en/opportunities/viduai-e5cb73/",
-      "take_url_zh": "https://take.hk/opportunities/viduai-e5cb73/"
     },
     {
       "slug": "h3image-miora-f94334",

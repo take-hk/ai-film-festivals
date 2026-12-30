@@ -6,7 +6,7 @@
 > - **Recurring Festival Submission Library (35 festivals)**: [take.hk/en/opportunities/library/](https://take.hk/en/opportunities/library/)
 > - **Live Subscribable Calendar (.ics)**: [`https://take.hk/en/opportunities.ics`](https://take.hk/en/opportunities.ics) (or mirror [`calendar/ai-film-festivals.ics`](./calendar/ai-film-festivals.ics))
 > - **Public JSON API**: [`https://take.hk/api/opportunities.json`](https://take.hk/api/opportunities.json)
-> - **Data snapshot**: `2026-12-29` · **Active open calls**: `59` (`4` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `39`
+> - **Data snapshot**: `2026-12-30` · **Active open calls**: `59` (`4` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `39`
 
 ---
 
@@ -58,7 +58,6 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | 釜山短片节新设AI竞赛：2027年1月11日截止，AI奖300万韩元 _(orig.)_ | Film Festivals | 2027-01-11 (tz TBC) | TBC (unverified) | [Official](https://www.bisff.org/eng/page?pid=recruitment01) | [Details →](https://take.hk/en/opportunities/festival-ai-0ae16a/) |
 | Cuddler AI Short Film Award open for entries: $1,500 top prize, any genre, deadline January 13 | Other Opportunities | 2027-01-13 (tz TBC) | TBC (unverified) | [Official](https://x.com/CuddlerAI/status/2132437972263784700) | [Details →](https://take.hk/en/opportunities/cuddler-ai-d84da8/) |
 | 三项海外AI影像竞赛截止日汇总：Arena Zero、Vidu长片与Tripo先后截止 _(orig.)_ | Contests & Open Calls | 2027-01-14 (tz TBC) | TBC (unverified) | [Official](https://x.com/hypecheck_kr/status/2136259815219593477) | [Details →](https://take.hk/en/opportunities/ai-arena-zerovidutripo-040e03/) |
-| Alibaba Cloud AI Film Award cash prize pool of RMB 1.2 million: HappyWan works due January 14 | Film Festivals | 2027-01-14 (tz TBC) | TBC (unverified) | [Official](https://x.com/buildsoon/status/2134955789143937068) | [Details →](https://take.hk/en/opportunities/ai-happywan-80ff44/) |
 | Migoo × Wan same-prompt contest: $5,000 prize pool, closes Jan 14, 2027 (PT) | Platform Contests | 2027-01-14 (tz TBC) | TBC (unverified) | [Official](https://x.com/MigooAI/status/2133854883740827847) | [Details →](https://take.hk/en/opportunities/migoo-wan-same-prompt-contest-8be004/) |
 | Flick AI Film Festival 2027 call: free entry, $27,500 prize pool, closes January 15, 2027 | Film Festivals | 2027-01-15 (tz TBC) | TBC (unverified) | [Official](https://flick.art/festival) | [Details →](https://take.hk/en/opportunities/flick-ai-film-festival-2027-4f7a69/) |
 | Cascade Greenlight competition deadline updated: official rules show extension to January 19, 2027, $65,000 in cash prizes | Contests & Open Calls | 2027-01-19 (tz TBC) | TBC (unverified) | [Official](https://laurelume.com/opportunities/cascade-studio-greenlight-2026) | [Details →](https://take.hk/en/opportunities/cascade-greenlight-49e03f/) |
@@ -69,6 +68,7 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | Chicago AI Film Festival 2027 call for entries: free before December 31, final deadline January 31, 2027 | Film Festivals | 2027-01-31 (tz TBC) | TBC (unverified) | [Official](https://filmfreeway.com/PlaygroundPastime_Chicago) | [Details →](https://take.hk/en/opportunities/chicago-ai-film-festival-231959/) |
 | 第五届科幻星球大赛开启征集：新增生成式AI主题短片赛道 _(orig.)_ | Contests & Open Calls | 2027-01-31 (tz TBC) | TBC (unverified) | [Official](https://www.wcia.com/business/press-releases/ein-presswire/964514565/5th-science-fiction-planet-competition-opens-for-entries-worldwide/) | [Details →](https://take.hk/en/opportunities/contest-ai-0a9b7c/) |
 | Curtas Vila do Conde is an Oscar-qualifying festival, €25 entry until January 31 (deadline to be rechecked) | Film Festivals | 2027-01-31 (tz TBC) | TBC (unverified) | [Official](https://filmfreeway.com/curtasviladoconde/) | [Details →](https://take.hk/en/opportunities/curtas-vila-do-conde-7013e2/) |
+| 圣塞巴斯蒂安 Kursaal-AI 征集至 2027 年 1 月 31 日：短片 1 至 30 分钟，报名费 10 欧元 _(orig.)_ | Contests & Open Calls | 2027-01-31 (tz TBC) | TBC (unverified) | [Official](https://filmmakers.festhome.com/en/festival/9862) | [Details →](https://take.hk/en/opportunities/kursaal-ai-2027-8b61f1/) |
 | NEXMUSE AI Music Video Contest: ₩21,000,000 pool, closes Jan 31, 2027 | Platform Contests | 2027-01-31 | TBC (unverified) | [Official](https://nexmuse.kr) | [Details →](https://take.hk/en/opportunities/nexmuse-ai-music-video-contest-pool-closes-e1687c/) |
 | "Eizo Sakka 100-nin 2027" call opens: works released in 2026–2027 eligible, vertical format accepted | Contests & Open Calls | 2027-02-03 (tz TBC) | TBC (unverified) | [Official](https://x.com/VookJp/status/2133502472677429258) | [Details →](https://take.hk/en/opportunities/contest-2026-2027-f23042/) |
 | AI CINEMA Montréal 2027 call for entries: final deadline February 5, 2027 | Film Festivals | 2027-02-05 (tz TBC) | TBC (unverified) | [Official](https://iamcinemafestival.com/) | [Details →](https://take.hk/en/opportunities/ai-cinema-montreal-261e19/) |
@@ -90,6 +90,7 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | ADC大赛与CapCut AI活动：报名可申请30000积分跑Seedance 2.5 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/milesfroqx/status/2135886898971525255) | [Details →](https://take.hk/en/opportunities/adccapcut-ai-e87ebd/) |
 | 静冈国际映像创意挑战 2026 生成 AI 部门征集开启：15 秒起投 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://koubo.jp/press-release/prtimes/c171338_r4) | [Details →](https://take.hk/en/opportunities/contest-2026-ai-4bc77d/) |
 | Inaugural M.AI International AI Short Film Festival screens 100 shorts December 18–20 in Cagliari, Sardinia: selected from 2,896 submissions | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://www.awn.com/news/inaugural-mai-festival-brings-100-ai-made-shorts-sardinia) | [Details →](https://take.hk/en/opportunities/festival-ai-6f57fa/) |
+| “中国故事”AI 影创产业高峰对话在杭州举行，青年计划与中欧影展 AI 单元征集同步发布 _(orig.)_ | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://www.visionvip.cn/article/8439) | [Details →](https://take.hk/en/opportunities/festival-ai-960546/) |
 | AI电影节清单12月25日更新：新增9件、更新2件并列截止日 _(orig.)_ | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/KoichiMiwa/status/2136237355891843541) | [Details →](https://take.hk/en/opportunities/festival-bee444/) |
 | FIRST SHOT launches AI animation call: funding, voice casting, promotion and production support | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/firstshot_kaka/status/2131584843850944736) | [Details →](https://take.hk/en/opportunities/first-shot-ai-902386/) |
 | Genesis.exe global AI short film challenge launches: winning works to air on VIU | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/Imaginary_Ones/status/2128046064481788093) | [Details →](https://take.hk/en/opportunities/genesis-exe-ai-viu-5b8d35/) |
@@ -99,7 +100,6 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | Runway AI Film Festival 2027 returns: screenings in New York, Los Angeles and Tokyo, submissions open | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/runwayml/status/2123098732770263485) | [Details →](https://take.hk/en/opportunities/runway-ai-2027-81c48c/) |
 | Tripo H3.5创作者挑战开启：奖品含3D打印机与1000美元 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/tripoai/status/2135903297210827238) | [Details →](https://take.hk/en/opportunities/tripo-h3-7823a7/) |
 | Tripothon S1.5开发更新征集：称每条合格更新10美元、每队上限200美元 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/tripoai/status/2136144946076029067) | [Details →](https://take.hk/en/opportunities/tripothon-s1-3d6a06/) |
-| Vidu×阿里云AI电影奖开启：称奖金达数百万美元 _(orig.)_ | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/ViduAI_official/status/2135720588845228445) | [Details →](https://take.hk/en/opportunities/viduai-e5cb73/) |
 
 ---
 
