@@ -1,24 +1,9 @@
 {
   "schema": "take-ai-film-festivals-featured/v1",
   "source": "https://take.hk/api/home-bundle.json?lang=en",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "count": 6,
   "items": [
-    {
-      "id": "fest-008",
-      "name": "ReelFlix AI Microdrama / AI Series Competition",
-      "status": "open",
-      "verified": true,
-      "deadline_iso": "2026-12-31",
-      "deadline_display": "12/31 (timezone TBC)",
-      "entry_fee": "Free",
-      "free": true,
-      "prize": "$100,000 + 5×$1,000",
-      "prize_usd": 100000,
-      "location": "online",
-      "official_url": "https://reelflix.app/competition",
-      "checked_at": "2026-12-15"
-    },
     {
       "id": "fest-011",
       "name": "Chroma Awards Season 2",
@@ -92,6 +77,21 @@
       "prize_usd": 0,
       "location": "EU–China / global call",
       "official_url": "https://www.eucnff.com/ai-cinema/call-for-entries-en/",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "fest-019",
+      "name": "OMNI International AI Film Festival TOKYO 2027",
+      "status": "open",
+      "verified": true,
+      "deadline_iso": null,
+      "deadline_display": "date TBC",
+      "entry_fee": "to verify",
+      "free": false,
+      "prize": "¥500,000+ (incl. Kling special award)",
+      "prize_usd": 0,
+      "location": "Tokyo, Japan",
+      "official_url": "https://www.omnitokyo.com/2027/",
       "checked_at": "2026-12-15"
     }
   ]
