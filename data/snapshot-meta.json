@@ -1,9 +1,9 @@
 {
   "schema": "take-ai-film-festivals-meta/v1",
-  "updated": "2027-01-01",
-  "snapshot_sha256_16": "02d445be4b879847",
-  "opportunities_total": 63,
-  "opportunities_open": 59,
+  "updated": "2027-01-02",
+  "snapshot_sha256_16": "24ca934ffdecb80a",
+  "opportunities_total": 64,
+  "opportunities_open": 60,
   "opportunities_stale": 4,
   "featured_verified": 6,
   "directory_festivals": 35,

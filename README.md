@@ -6,7 +6,7 @@
 > - **Recurring Festival Submission Library (35 festivals)**: [take.hk/en/opportunities/library/](https://take.hk/en/opportunities/library/)
 > - **Live Subscribable Calendar (.ics)**: [`https://take.hk/en/opportunities.ics`](https://take.hk/en/opportunities.ics) (or mirror [`calendar/ai-film-festivals.ics`](./calendar/ai-film-festivals.ics))
 > - **Public JSON API**: [`https://take.hk/api/opportunities.json`](https://take.hk/api/opportunities.json)
-> - **Data snapshot**: `2027-01-01` · **Active open calls**: `59` (`4` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `39`
+> - **Data snapshot**: `2027-01-02` · **Active open calls**: `60` (`4` stale archived) · **Recurring festivals**: `35` · **Calendar events**: `39`
 
 ---
 
@@ -33,7 +33,7 @@ https://take.hk/en/opportunities.ics
 
 ---
 
-## 2. All Active Open Calls & Contests (59)
+## 2. All Active Open Calls & Contests (60)
 
 Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-open.csv) · [`data/opportunities.json`](./data/opportunities.json) · [Live Board](https://take.hk/en/opportunities/)
 
@@ -41,13 +41,12 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 
 | Title | Category | Deadline | Fee Status | Official | TAKE.HK Page |
 |---|---|---|---|---|---|
-| OMNI TOKYO 2027 call: free entry, over ¥500,000 in total prizes, closes January 1, 2027 | Film Festivals | 2027-01-01 (tz TBC) | TBC (unverified) | [Official](https://omnitokyo.com/2027) | [Details →](https://take.hk/en/opportunities/omni-international-ai-film-festival-tokyo-3f8914/) |
 | Argil视频黑客松开启：30秒电影、10名胜者分4500美元奖金 _(orig.)_ | Contests & Open Calls | 2027-01-04 (tz TBC) | TBC (unverified) | [Official](https://x.com/argildotai/status/2135746606662337008) | [Details →](https://take.hk/en/opportunities/argil-eb80fd/) |
 | PixVerse V7 Christmas prompt call: share prompts to the prompt library, first place wins $250 | Contests & Open Calls | 2027-01-04 (tz TBC) | TBC (unverified) | [Official](https://x.com/PixVerse/status/2133132539598692481) | [Details →](https://take.hk/en/opportunities/pixverse-v7-5d6ca3/) |
 | Arena Zero竞赛开启：5至15分钟剧集争5万美元大奖 _(orig.)_ | Contests & Open Calls | 2027-01-05 (tz TBC) | TBC (unverified) | [Official](https://x.com/higgsfield_ai/status/2135858316962361745) | [Details →](https://take.hk/en/opportunities/arena-zero-ecc5d4/) |
-| Arena Zero 征集开启：5–15 分钟剧集竞逐 5 万美元大奖 _(orig.)_ | Contests & Open Calls | 2027-01-06 (tz TBC) | TBC (unverified) | [Official](https://higgsfield.ai/creator-hub/changelog/2026-12#arena-zero-contest) | [Details →](https://take.hk/en/opportunities/arena-zero-57242b/) |
 | Higgsfield Arena Zero 征集开启：原创单集奖金 5 万美元 _(orig.)_ | Contests & Open Calls | 2027-01-06 (tz TBC) | TBC (unverified) | [Official](https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original) | [Details →](https://take.hk/en/opportunities/higgsfield-arena-zero-89c7b4/) |
 | Chroma Awards Season 2 opens, with over $450,000 in cash prizes | Contests & Open Calls | 2027-01-07 (tz TBC) | TBC (unverified) | [Official](https://x.com/magnific/status/2116496744490094763) | [Details →](https://take.hk/en/opportunities/chroma-awards-6e2fbd/) |
+| Higgsfield Arena Zero征集开投：5到15分钟单集、1月7日截止 _(orig.)_ | Contests & Open Calls | 2027-01-07 (tz TBC) | TBC (unverified) | [Official](https://higgsfield.ai/creator-hub/changelog/2026-12#arena-zero-contest) | [Details →](https://take.hk/en/opportunities/higgsfield-arena-zero-57242b/) |
 | 首届AIMMOVIE AI电影奖征集5至30分钟作品，2027年1月10日截止 _(orig.)_ | Film Festivals | 2027-01-10 (tz TBC) | TBC (unverified) | [Official](https://studioaim.co.kr/en/media/6b29dc8606c99c0554c070b7) | [Details →](https://take.hk/en/opportunities/aimmovie-20c754/) |
 | Napoli AI Film Festival call: closes January 10, 2027 (official website terms) | Film Festivals | 2027-01-10 (tz TBC) | TBC (unverified) | [Official](https://www.napoliaifilmfestival.com/competition/) | [Details →](https://take.hk/en/opportunities/napoli-ai-film-festival-81a77c/) |
 | 釜山短片节新设AI竞赛：2027年1月11日截止，AI奖300万韩元 _(orig.)_ | Film Festivals | 2027-01-11 (tz TBC) | TBC (unverified) | [Official](https://www.bisff.org/eng/page?pid=recruitment01) | [Details →](https://take.hk/en/opportunities/festival-ai-0ae16a/) |
@@ -69,6 +68,7 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | NEXMUSE AI Music Video Contest: ₩21,000,000 pool, closes Jan 31, 2027 | Platform Contests | 2027-01-31 | TBC (unverified) | [Official](https://nexmuse.kr) | [Details →](https://take.hk/en/opportunities/nexmuse-ai-music-video-contest-pool-closes-e1687c/) |
 | "Eizo Sakka 100-nin 2027" call opens: works released in 2026–2027 eligible, vertical format accepted | Contests & Open Calls | 2027-02-03 (tz TBC) | TBC (unverified) | [Official](https://x.com/VookJp/status/2133502472677429258) | [Details →](https://take.hk/en/opportunities/contest-2026-2027-f23042/) |
 | AI CINEMA Montréal 2027 call for entries: final deadline February 5, 2027 | Film Festivals | 2027-02-05 (tz TBC) | TBC (unverified) | [Official](https://iamcinemafestival.com/) | [Details →](https://take.hk/en/opportunities/ai-cinema-montreal-261e19/) |
+| BLOOM征集：1至3分钟生成式AI短片，2月8日截止 _(orig.)_ | Contests & Open Calls | 2027-02-08 (tz TBC) | TBC (unverified) | [Official](https://x.com/interna90381758/status/2139108260426772784) | [Details →](https://take.hk/en/opportunities/bloom-563c1b/) |
 | BLOOM Generative AI Video Contest: ¥1,000,000 prize pool, closes Feb 8, 2027 | Platform Contests | 2027-02-08 | TBC (unverified) | [Official](https://bloom-aicontest.com) | [Details →](https://take.hk/en/opportunities/bloom-generative-ai-video-contest-prize-pool-4c5bce/) |
 | +RAIN Film Festival 2027 call opens: submissions close February 15, 2027 | Film Festivals | 2027-02-15 (tz TBC) | TBC (unverified) | [Official](https://www.reddit.com/r/StableDiffusion/comments/1y3ffzc/rain_film_festival_2027/) | [Details →](https://take.hk/en/opportunities/rain-2027-9a9fe7/) |
 | World AI Film Festival (WAIFF) Cannes 2027 call: deadline February 15, 2027; 18 countries including China must enter via their national chapter | Film Festivals | 2027-02-15 (tz TBC) | TBC (unverified) | [Official](https://worldaifilmfestival.com/) | [Details →](https://take.hk/en/opportunities/world-ai-film-festival-waiff-cannes-2027-381727/) |
@@ -86,6 +86,7 @@ Machine-readable exports: [`data/opportunities-open.csv`](./data/opportunities-o
 | 大疆天空之城影像大赛开赛：奖池超180万元，明确严禁 AI 生成画面参赛 _(orig.)_ | Contests & Open Calls | 2027-04-16 (tz TBC) | TBC (unverified) | [Official](https://article.photofans.cn/article-64096-1.html) | [Details →](https://take.hk/en/opportunities/contest-ai-04928a/) |
 | ADC大赛与CapCut AI活动：报名可申请30000积分跑Seedance 2.5 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/milesfroqx/status/2135886898971525255) | [Details →](https://take.hk/en/opportunities/adccapcut-ai-e87ebd/) |
 | 静冈国际映像创意挑战 2026 生成 AI 部门征集开启：15 秒起投 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://koubo.jp/press-release/prtimes/c171338_r4) | [Details →](https://take.hk/en/opportunities/contest-2026-ai-4bc77d/) |
+| 2027年1月在办AI视频比赛清单：50余项附奖金、规则与直达链接 _(orig.)_ | Contests & Open Calls | Rolling / TBC | TBC (unverified) | [Official](https://x.com/CutCostAI/status/2138863750472253648) | [Details →](https://take.hk/en/opportunities/contest-854945/) |
 | Inaugural M.AI International AI Short Film Festival screens 100 shorts December 18–20 in Cagliari, Sardinia: selected from 2,896 submissions | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://www.awn.com/news/inaugural-mai-festival-brings-100-ai-made-shorts-sardinia) | [Details →](https://take.hk/en/opportunities/festival-ai-6f57fa/) |
 | “中国故事”AI 影创产业高峰对话在杭州举行，青年计划与中欧影展 AI 单元征集同步发布 _(orig.)_ | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://www.visionvip.cn/article/8439) | [Details →](https://take.hk/en/opportunities/festival-ai-960546/) |
 | AI 电影奖征集：最佳 AI 短片1000美元、最佳制作250美元，1月30日好莱坞 _(orig.)_ | Film Festivals | Rolling / TBC | TBC (unverified) | [Official](https://x.com/aifilmfestorg/status/2138765010944065549) | [Details →](https://take.hk/en/opportunities/festival-ai-9cda89/) |
